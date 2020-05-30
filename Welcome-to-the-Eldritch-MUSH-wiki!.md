@@ -1,5 +1,3 @@
-# Welcome to the Eldritch MUSH wiki!
-
 Here you will find everything you need to get started on your online Eldritch adventure. 
 
 ### If you are familiar with both Eldritch and MUSH's, you can skip ahead to the Eldritch MUSH Command Dictionary and Building Guide sections.
