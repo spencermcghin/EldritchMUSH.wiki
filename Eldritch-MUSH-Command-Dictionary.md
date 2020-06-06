@@ -1,0 +1,1 @@
+* **setmelee <0 or 1>** - 0 unequips your weapon, 1 equips your weapon. You must have a weapon to equip or unequip, otherwise your character will just assume a defensive position.
