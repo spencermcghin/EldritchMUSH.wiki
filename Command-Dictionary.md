@@ -22,4 +22,4 @@ For example, a user can type "hit Karen", "punch Karen", "bash Karen", "strike K
   * Aliases: **hit**, **slash**, **bash**, **punch**
 * **kill \<target\>** - If another user or NPC has had enough damage done to them, the user can attempt to perform a killing blow against them. Depending on the amount of damage that has been done to the target, the target will either enter the bleeding state, or the dying state.
   * Aliases: **finish**
-* **shoot \<target\>** - If your character is equipped with a bow (see **setbow**), then 
+* **shoot \<target\>** - If your character is equipped with a bow (see **setbow**), they can shoot another user, NPC, or thing with a bow. A die roll is performed to determine whether or not the shot was successful. If successful, damage will be applied to the object that was struck.
