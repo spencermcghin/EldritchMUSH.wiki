@@ -1,2 +1,3 @@
-* **setmelee #** - Unequips (# = 0) or equips (# = 1) your character's weapon. If your character has no weapon, they will lower (# = 0) or raise (# = 1) their fists.
-* **setweaponvalue #** - Removes any weapon that your character had from their inventory. This is not a literal drop; in other words, the weapon cannot be made available to other players, it simply goes away and your character will only have their fists as weapons.
+* **setmelee #** - Possible values: 0 or 1 - Unequips (0) or equips (1) your character's weapon. If your character has no weapon, they will lower (0) or raise (1) their fists.
+* **setweaponvalue #** - Possible values: 0, 1, 2, 3, or 4 - Makes a certain weapon type available to your character for equipping. This can be thought of as putting a weapon into your inventory or removing a weapon from your inventory. This can only be set to one value, so your character cannot have two different types of weapons at once.
+* * 0 - Removes the weapon from your inventory. This does not "drop" the weapon, it simply makes it go away, therefore leaving your character with only fists as weapons.
