@@ -1,6 +1,8 @@
 ### How to use this guide:
 Below, you will find a list of commands available to you during your adventures in the Eldritch MUSH.
+
 Commands are denoted by the name of the command followed by the command options inside brackets **<>**. You should not type the brackets in the command line of the MUSH, only type the option you wish to apply to the command. 
+
 For example, if you wish to equip your melee weapon, you would type "setmelee 1" and hit enter. You would **not** type "setmelee <1>".
 
 * **setmelee <#>**
