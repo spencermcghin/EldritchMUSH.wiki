@@ -1,2 +1,2 @@
 * **setmelee** - Options: **<0 or 1>** - Using the command "setmelee 0" will unequip your weapon; "setmelee 1" equips your weapon. If you do not have a weapon to equip or unequip, then your character will assume a defensive position and use their fists for combat.
-* **setweaponvalue <0, 1, 2, 3, or 4>** - To make a weapon available to you
+* **setweaponvalue 0, 1, 2, 3, or 4** - To make a weapon available to you
