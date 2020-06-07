@@ -1,4 +1,4 @@
-### How to use this guide:
+## How to use this guide
 Below, you will find a list of commands available to you during your adventures in the Eldritch MUSH.
 
 Commands are denoted by the name of the command followed by the command options inside brackets **<>**. You should not type the brackets in the command line of the MUSH, only type the option you wish to apply to the command. 
@@ -8,6 +8,9 @@ For example, if you wish to equip your melee weapon, you would type "setmelee 1"
 Sometimes, a command has aliases. This means you can use any of the aliases to perform the same command. These aliases will be denoted as part of the command definition.
 
 For example, a user can type "hit Karen", "punch Karen", "bash Karen", "strike Karen", or "slash Karen", and these will all perform the same exact action.
+
+### Character Commands
+The following commands can be used by characters at any time, in any location.
 
 * **setmelee <#>**
   * 0 - Unequips your character's weapon or lowers their fists.
@@ -21,3 +24,8 @@ For example, a user can type "hit Karen", "punch Karen", "bash Karen", "strike K
 * **strike \<target\>** - When your character is ready for combat (see **setmelee**), they can strike another user, NPC, or thing with a melee weapon. Striking is a basic hit and a die roll is performed to determine whether or not the hit was successful. If successful, damage will be applied to the object that was struck.
   * Aliases: **hit**, **slash**, **bash**, **punch**
 * **shoot \<target\>** - If your character is equipped with a bow (see **setbow**), they can shoot another user, NPC, or thing with a bow. A die roll is performed to determine whether or not the shot was successful. If successful, damage will be applied to the object that was struck.
+
+### Character Generation Commands
+The following commands can only be used in the character generation room. Once the character has entered the game, they cannot use these commands.
+
+### 
