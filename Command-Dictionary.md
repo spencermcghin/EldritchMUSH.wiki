@@ -12,11 +12,14 @@ For example, a user can type "hit Karen", "punch Karen", "bash Karen", "strike K
 * **setmelee <#>**
   * 0 - Unequips your character's weapon or lowers their fists.
   * 1 - Equips your character's weapon or raises their fists.
-* **setweaponvalue <#>** - Makes a weapon available to your character for equipping, or removes the weapon. This can be thought of as putting a weapon into your inventory or removing a weapon from your inventory. This can only be set to one value at a time, i.e., setweaponvalue cannot be 1 and 2, it can only be 1 or 2.
-  * 0 - Removes the weapon from your inventory. This does not "drop" the weapon, it simply makes it go away, therefore leaving your character with only fists as weapons.
-  * 1 - 
-  * 2 - 
-  * 3 - 
-  * 4 -
-* **strike <user, npc, or thing>** - When your character is ready for combat (see **setmelee**), they can strike another user, NPC, or thing. Striking is a basic hit and a die roll is performed to determine whether or not the hit was successful. If successful, damage will be applied to the object that was struck.
+* **setweaponvalue <#>** - 
+  * 0 - Essentially removes the weapon from your inventory. This does not "drop" the weapon, it simply makes it go away, therefore leaving your character with only fists as weapons.
+  * 1 - Sets a weapon value of 1 to your character. This equates to a level 1 melee weapon (one-handed or two-handed) or a level 1 bow.
+  * 2 - Sets a weapon value of 2 to your character. This equates to a level 2 melee weapon (one-handed or two-handed) or a level 2 bow.
+  * 3 - Sets a weapon value of 3 to your character. This equates to a level 3 melee weapon (one-handed or two-handed) or a level 3 bow.
+  * 4 - Sets a weapon value of 4 to your character. This equates to a level 4 melee weapon (one-handed or two-handed) or a level 4 bow.
+* **strike <target>** - When your character is ready for combat (see **setmelee**), they can strike another user, NPC, or thing with a melee weapon. Striking is a basic hit and a die roll is performed to determine whether or not the hit was successful. If successful, damage will be applied to the object that was struck.
   * Aliases: **hit**, **slash**, **bash**, **punch**
+* **kill <target>** - If another user or NPC has had enough damage done to them, the user can attempt to perform a killing blow against them. Depending on the amount of damage that has been done to the target, the target will either enter the bleeding state, or the dying state.
+  * Aliases: **finish**
+* **shoot <target>** - If your character is equipped with a bow (see **setbow**), then 
