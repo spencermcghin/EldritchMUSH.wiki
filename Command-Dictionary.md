@@ -12,6 +12,10 @@ For example, a user can type "hit Karen", "punch Karen", "bash Karen", "strike K
 ### Character Commands
 The following commands can be used by characters at any time, in any location.
 
+* **charsheet** - View your character's full skill and status list.
+  * Aliases: **sheet**, **char sheet**, **character sheet**, **view sheet**
+* **charstatus** - View a brief summary of your character's combat status.
+  * Aliases: **status**, **char status**, **character status**, **view status**
 * **setmelee <#>**
   * 0 - Unequips your character's weapon or lowers their fists.
   * 1 - Equips your character's weapon or raises their fists.
