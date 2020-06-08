@@ -29,7 +29,7 @@ The following commands can be used by characters at any time, in any location.
   * Aliases: **hit**, **slash**, **bash**, **punch**
 * **shoot \<target\>** - If your character is equipped with a bow (see **setbow**), they can shoot another user, NPC, or thing with a bow. A die roll is performed to determine whether or not the shot was successful. If successful, damage will be applied to the object that was struck.
 
-### Character Generation Commands
+### Character Generation Commands - chargen only!
 The following commands can only be used in the character generation room, **chargen**. Once the character has entered the game from this room, they cannot use these commands.
 
 * **setperception \<level\>** - Sets your level of perception. This will reveal secret information in rooms and on objects.
@@ -40,6 +40,6 @@ The following commands can only be used in the character generation room, **char
 
 * **setmedicine \<level\>** - Sets level of medicine.
 
-* **stabilize \<level\>** - Sets level of stabilize.
+* **setstabilize \<level\>** - Sets level of stabilize.
 
 ### 
