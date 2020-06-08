@@ -55,11 +55,15 @@ The following commands can only be used in the character generation room, **char
 
 * **setmasterofarms \<level\>** - Sets your level of master of arms. This score is used to determine your attack score in game when in combat.
 
-* **setmedicine \<level\>** - Sets level of medicine. Target of the skill gains one body point per use until they are at 1 body. This ability will not allow the target to go over 1 body point. Note that using this effect will set the weakness condition on the target. Only works while target's body between -3 and 0.
+* **setmedicine \<level\>** - Sets level of medicine.
 
-* **setstabilize \<level\>** - Sets level of stabilize. Target of the skill gains one body point per use until they are at 1 body. This ability will not allow the target to go over 1 body point. Note that using this effect will set the weakness condition on the target. Only works while target's body between -6 and 0. A character is considered dead after dropping below -6 body.
+* **setstabilize \<level\>** - Sets level of stabilize.
 
 * **setwyldinghand \<level\>** - Sets level of the wylding hand skill. This score is used to determine your attack score in game when in combat.
+
+* **medicine <target>** - Target of the skill gains one body point per use until they are at 1 body. This ability will not allow the target to go over 1 body point. Note that using this effect will set the weakness condition on the target. Only works while target's body between -3 and 0.
+
+* **stabilize <target>** - Target of the skill gains one body point per use until they are at 1 body. This ability will not allow the target to go over 1 body point. Note that using this effect will set the weakness condition on the target. Only works while target's body between -6 and 0. A character is considered dead after dropping below -6 body.
 
 #### Active Martial Skills
 Unless otherwise noted, you will need to roll an attack roll to determine success of the attack. This is done by using the corresponding command.
