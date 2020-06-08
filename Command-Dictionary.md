@@ -16,9 +16,12 @@ The following commands can be used by characters at any time, in any location.
   * Aliases: **sheet**, **char sheet**, **character sheet**, **view sheet**
 * **charstatus** - View a brief summary of your character's combat status.
   * Aliases: **status**, **char status**, **character status**, **view status**
-* **setmelee <#>**
+* **setmelee <#>** - You must equip a weapon/fists before you are able to attack. You will not be able to equip a bow if this is set to 1.
   * 0 - Unequips your character's weapon or lowers their fists.
   * 1 - Equips your character's weapon or raises their fists.
+* **setbow <#>** - You must equip a bow before you are able to use the shoot command. You will not be able to equip a melee weapon if this is set to 1.
+  * 0 - Unequips your bow.
+  * 1 - Equips your bow.
 * **setweaponvalue <#>** - 
   * 0 - Sets a weapon value of 0 to your character. This equates to your character using their fists.
   * 1 - Sets a weapon value of 0 to your character. This equates to a level 0 melee weapon (one-handed or two-handed) or a level 0 bow.
@@ -28,10 +31,16 @@ The following commands can be used by characters at any time, in any location.
 * **strike \<target\>** - When your character is ready for combat (see **setmelee**), they can strike another user, NPC, or thing with a melee weapon. Striking is a basic hit and a die roll is performed to determine whether or not the hit was successful. If successful, damage will be applied to the object that was struck.
   * Aliases: **hit**, **slash**, **bash**, **punch**
 * **shoot \<target\>** - If your character is equipped with a bow (see **setbow**), they can shoot another user, NPC, or thing with a bow. A die roll is performed to determine whether or not the shot was successful. If successful, damage will be applied to the object that was struck.
+* **settough <#>** - Sets the tough level of your character. Used as a variable in determining total Armor Value.
+* **setshieldvalue <#>** - Sets the shield value of your shield. This is used to determine how many points it adds to your total Armor Value.
+* **setbody <#>** - Sets the body value of your character. All characters start with three body. Note that bow and Cleave attacks will subtract from your body.
 
-### Character Generation Commands - chargen only!
+
+
+### Character Generation Commands
 The following commands can only be used in the character generation room, **chargen**. Once the character has entered the game from this room, they cannot use these commands.
 
+#### General Skills
 * **setperception \<level\>** - Sets your level of perception. This will reveal secret information in rooms and on objects.
 
 * **settracking \<level\>** - Sets your level of tracking. This will reveal secret information in rooms and on objects.
@@ -41,5 +50,10 @@ The following commands can only be used in the character generation room, **char
 * **setmedicine \<level\>** - Sets level of medicine.
 
 * **setstabilize \<level\>** - Sets level of stabilize.
+
+* **setwyldinghand \<level\>** - Sets level of the wylding hand skill. This score is used to determine your attack score in game when in combat.
+
+#### Active Martial Skills
+* **setresist \<level\>** - Sets level of the wylding hand skill. This score is used to determine your attack score in game when in combat.
 
 ### 
