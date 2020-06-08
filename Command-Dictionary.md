@@ -32,6 +32,14 @@ The following commands can be used by characters at any time, in any location.
 ### Character Generation Commands
 The following commands can only be used in the character generation room, **chargen**. Once the character has entered the game from this room, they cannot use these commands.
 
-* **setperception <level>** - Sets your level of perception. This will reveal secret information in rooms and on objects.
+* **setperception \<level\>** - Sets your level of perception. This will reveal secret information in rooms and on objects.
+
+* **settracking \<level\>** - Sets your level of tracking. This will reveal secret information in rooms and on objects.
+
+* **setmasterofarms \<level\>** - Sets your level of master of arms. This score is used to determine your attack score in game when in combat.
+
+* **setmedicine \<level\>** - Sets level of medicine.
+
+* **stabilize \<level\>** - Sets level of stabilize.
 
 ### 
