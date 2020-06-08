@@ -55,16 +55,19 @@ The following commands can only be used in the character generation room, **char
 
 * **setmasterofarms \<level\>** - Sets your level of master of arms. This score is used to determine your attack score in game when in combat.
 
-* **setmedicine \<level\>** - Sets level of medicine.
+* **setmedicine \<level\>** - Sets level of medicine. Target of the skill gains one body point per use until they are at 1 body. This ability will not allow the target to go over 1 body point. Note that using this effect will set the weakness condition on the target. Only works while target's body between -3 and 0.
 
-* **setstabilize \<level\>** - Sets level of stabilize.
+* **setstabilize \<level\>** - Sets level of stabilize. Target of the skill gains one body point per use until they are at 1 body. This ability will not allow the target to go over 1 body point. Note that using this effect will set the weakness condition on the target. Only works while target's body between -6 and 0. A character is considered dead after dropping below -6 body.
 
 * **setwyldinghand \<level\>** - Sets level of the wylding hand skill. This score is used to determine your attack score in game when in combat.
 
-#### Active Martial Skills #### - Unless otherwise noted, you will need to roll an attack roll to determine success of the attack. This is done by using the corresponding command.
+#### Active Martial Skills
+Unless otherwise noted, you will need to roll an attack roll to determine success of the attack. This is done by using the corresponding command.
 
 * **setresist \<level\>** - Sets level of the resist skill. You will be limited to this number during the course of play, or for the day. Resist adds one point to your total body value and negates the effects of an active martial skill. Do not need to roll for hit success using this attack.
 
 * **setdisarm \<level\>** - Sets level of the disarm skill. You will be limited to this number during the course of play, or for the day. Resist adds one point to your total body value and may make your opponent lose their turn next round.
+
+
 
 ### 
