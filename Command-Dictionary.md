@@ -30,6 +30,8 @@ The following commands can be used by characters at any time, in any location.
 * **shoot \<target\>** - If your character is equipped with a bow (see **setbow**), they can shoot another user, NPC, or thing with a bow. A die roll is performed to determine whether or not the shot was successful. If successful, damage will be applied to the object that was struck.
 
 ### Character Generation Commands
-The following commands can only be used in the character generation room. Once the character has entered the game, they cannot use these commands.
+The following commands can only be used in the character generation room, **chargen**. Once the character has entered the game from this room, they cannot use these commands.
+
+* **setperception <level> - 
 
 ### 
