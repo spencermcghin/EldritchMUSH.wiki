@@ -32,6 +32,6 @@ The following commands can be used by characters at any time, in any location.
 ### Character Generation Commands
 The following commands can only be used in the character generation room, **chargen**. Once the character has entered the game from this room, they cannot use these commands.
 
-* **setperception <level> - 
+* **setperception <level>** - Sets your level of perception. This will reveal secret information in rooms and on objects.
 
 ### 
