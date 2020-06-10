@@ -11,7 +11,7 @@
 
 ***
 
-In this section you will find:
+### In this section you will find:
 * Tools
   * Mudlet
   * Discord
@@ -40,6 +40,24 @@ You can find the Eldritch MUSH Discord channel here:
 **<Insert Link>**
 
 ## How do I connect to Eldritch MUSH?
-In Mudlet, navigate to the Connect option at the top right of the window.
+In Mudlet, navigate to the **Connect** option at the top right of the window.
 
-> ![MudletConnect](images/MudletConnect.png)
+> ![Mudlet Connect](images/MudletConnect.png)
+
+Choose **Connect** from the drop down and the following pop-up should appear. Select **New** as circled in red.
+
+> ![Mudlet Connect Popup](images/MudletConnectPopup.png)
+
+Enter the details of the game on the right hand side. You can enter your character name and password once you have connected to the server, but your character isn't created yet so you won't have to add those details here. Be sure to select the Discord option if you plan to use Discord while connected to the MUSH.
+
+> ![Mudlet Enter Game Details](images/MudletEnterGameDetails.png)
+
+Click **Connect*.
+
+> ![Mudlet Select Connect](images/MudletSelectConnect.png)
+
+You should now be connected to the game.
+
+> ![Mudlet Connected To Game] (images/MudletConnectedToGame.png)
+
+### Creating a Character
