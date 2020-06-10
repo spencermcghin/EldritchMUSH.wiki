@@ -57,6 +57,7 @@ The WHO command will tell you WHO's online currently. It will also tell you how 
 Paging is used to send a private message to someone. That person does not have to be in the room with you or even logged in. If they are offline, the player will get the message when they log back in. You can use one of two commands to send private messages to other players.
 
 **_page \<Message you'd like to send\>_**
+
 **_tell \<Message you'd like to send\>_**
 
 > ![Mudlet Page Command](images/MudletPageCommand.png)
