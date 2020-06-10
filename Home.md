@@ -3,15 +3,15 @@
 Here you will find everything you need to get started on your online Eldritch adventure. 
 
 ## Table of Contents
-* [What is Eldritch? What is a MUSH (or MUD)?](https://github.com/spencermcghin/mush_test/wiki/Welcome-to-the-Eldritch-MUSH-wiki/) **(You are here)**
-* Tools Needed and How to Connect
-* MUSHing 101
-* Character Creation (Chargen)
-* The World Beyond Chargen
-* MUSH Combat
-* Command Dictionary
-* Building Guide
-* FAQ
+* [Home - What is Eldritch? What is a MUSH?](https://github.com/spencermcghin/mush_test/wiki/Home/) **(You are here)**
+* [Tools Needed and How to Connect](https://github.com/spencermcghin/mush_test/wiki/Tools-Needed-and-How-to-Connect/)
+* [MUSHing 101](https://github.com/spencermcghin/mush_test/wiki/MUSHing-101/)
+* [Character Creation (Chargen)](https://github.com/spencermcghin/mush_test/wiki/Character-Creation/)
+* [The World Beyond Chargen](https://github.com/spencermcghin/mush_test/wiki/The-World-Beyond-Chargen/)
+* [MUSH Combat](https://github.com/spencermcghin/mush_test/wiki/MUSH-Combat/)
+* [Command Dictionary](https://github.com/spencermcghin/mush_test/wiki/Command-Dictionary/)
+* [Building Guide](https://github.com/spencermcghin/mush_test/wiki/Building-Guide/)
+* [FAQ](https://github.com/spencermcghin/mush_test/wiki/FAQ/)
 
 ***
 
