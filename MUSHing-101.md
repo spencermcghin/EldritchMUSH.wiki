@@ -23,3 +23,11 @@ Before we go into a great amount of detail, let's go over the basics of what you
 
 ### Pro-Tip
 Before you start typing in the game, we recommend that you navigate to your **Profile Preferences** in Mudlet and set your options for **Input** to look like the following. Otherwise, your text is going to repeat in the display and linger in the typing area. It can get annoying.
+
+***
+
+### Previous Section
+* [Tools Needed, Connecting, and Logging In](https://github.com/spencermcghin/mush_test/wiki/Tools-Needed,-Connecting,-and-Logging-In/)
+
+### Next Section
+* [Character Creation (Chargen)](https://github.com/spencermcghin/mush_test/wiki/Character-Creation/)
