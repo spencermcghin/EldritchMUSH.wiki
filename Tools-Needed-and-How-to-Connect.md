@@ -52,12 +52,12 @@ Enter the details of the game on the right hand side. You can enter your charact
 
 > ![Mudlet Enter Game Details](images/MudletEnterGameDetails.png)
 
-Click **Connect*.
+Click **Connect**.
 
 > ![Mudlet Select Connect](images/MudletSelectConnect.png)
 
 You should now be connected to the game.
 
-> ![Mudlet Connected To Game] (images/MudletConnectedToGame.png)
+> ![Mudlet Connected To Game](images/MudletConnectedToGame.png)
 
 ### Creating a Character
