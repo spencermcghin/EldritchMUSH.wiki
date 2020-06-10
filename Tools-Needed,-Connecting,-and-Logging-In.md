@@ -60,14 +60,14 @@ You should now be connected to the game.
 
 > ![Mudlet Connected To Game](images/MudletConnectedToGame.png)
 
-### Creating a Character
+## Creating a Character
 You can now type in your character name and a password of your choosing. This will be the character name you'll be using when you are roleplaying on the Eldritch MUSH.
 
 **_create \<Character Name\> \<Password\>_**
 
 > ![Mudlet Create Character](images/MudletCreateCharacter.png)
 
-### Logging In
+## Logging In
 If account creation was successful, the following message will appear.
 
 > ![Mudlet Character Created](images/MudletCharacterCreated.png)
@@ -81,3 +81,11 @@ Now type the following to log in to the server.
 If you see the following screen and your location is "Limbo", then congratulations! You have logged in to the MUSH!
 
 > ![Mudlet Connected To Limbo](images/MudletConnectedToLimbo.png)
+
+***
+
+### Previous Section
+* [Home - What is Eldritch? What is a MUSH?](https://github.com/spencermcghin/mush_test/wiki/Home/)
+
+### Next Section
+* [MUSHing 101](https://github.com/spencermcghin/mush_test/wiki/MUSHing-101/)
