@@ -41,7 +41,7 @@ In the last example, you can see things like objects (AKA Things) and players (A
 > ![Mudlet Objects](images/MudletObjects.png)
 
 ## Interacting with Players
-When you come across players in the roleplay space, the intent is that you will use your ‘say’ and ‘pose’ commands to interact with the room in some way. There are ways to attack other characters using the combat system as well, but we’ll cover that in the next section. Make sure you review the section on MUSH etiquette, because there are some polite things to do when you play with others.
+When you come across players in the roleplay space, the intent is that you will use your "say" and "pose" commands to interact with the room in some way (find more about "saying" and "posing" in the [MUSHing 101](https://github.com/spencermcghin/mush_test/wiki/MUSHing-101/) . There are ways to attack other characters using the combat system as well, but we’ll cover that in the next section. Make sure you review the section on MUSH etiquette, because there are some polite things to do when you play with others.
 
 ## Interacting with Objects
 Objects come in three types.
