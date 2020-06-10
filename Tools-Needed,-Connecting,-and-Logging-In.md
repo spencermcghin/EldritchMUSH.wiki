@@ -81,3 +81,11 @@ Now type the following to log in to the server.
 If you see the following screen and your location is "Limbo", then congratulations! You have logged in to the MUSH!
 
 > ![Mudlet Connected To Limbo](images/MudletConnectedToLimbo.png)
+
+***
+
+### Previous Section
+* [Home - What is Eldritch? What is a MUSH?](https://github.com/spencermcghin/mush_test/wiki/Home/)
+
+### Next Section
+* [MUSHing 101](https://github.com/spencermcghin/mush_test/wiki/MUSHing-101/)
