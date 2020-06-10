@@ -1,4 +1,4 @@
-* [Home - What is Eldritch? What is a MUSH?](https://github.com/spencermcghin/mush_test/wiki/Home/) **(You are here)**
+* [Home - What is Eldritch? What is a MUSH?](https://github.com/spencermcghin/mush_test/wiki/Home/)
 * [Tools Needed, Connecting, and Logging In](https://github.com/spencermcghin/mush_test/wiki/Tools-Needed,-Connecting,-and-Logging-In/)
 * [MUSHing 101](https://github.com/spencermcghin/mush_test/wiki/MUSHing-101/)
 * [Character Creation (Chargen)](https://github.com/spencermcghin/mush_test/wiki/Character-Creation/)
