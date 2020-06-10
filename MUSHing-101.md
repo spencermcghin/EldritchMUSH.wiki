@@ -8,3 +8,18 @@
 * [Command Dictionary](https://github.com/spencermcghin/mush_test/wiki/Command-Dictionary/)
 * [Building Guide](https://github.com/spencermcghin/mush_test/wiki/Building-Guide/)
 * [FAQ](https://github.com/spencermcghin/mush_test/wiki/FAQ/)
+
+***
+
+### In this section you will find:
+* Speaking
+* Posing
+* WHO
+* Paging
+
+***
+
+Before we go into a great amount of detail, let's go over the basics of what you'll need to talk and interact with the game.
+
+### Pro-Tip
+Before you start typing in the game, we recommend that you navigate to your **Profile Preferences** in Mudlet and set your options for **Input** to look like the following. Otherwise, your text is going to repeat in the display and linger in the typing area. It can get annoying.
