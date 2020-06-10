@@ -1,6 +1,6 @@
 ## Table of Contents
 * [Home - What is Eldritch? What is a MUSH?](https://github.com/spencermcghin/mush_test/wiki/Home/)
-* [Tools Needed and How to Connect](https://github.com/spencermcghin/mush_test/wiki/Tools-Needed-and-How-to-Connect/) **(You are here)**
+* [Tools Needed, Connecting, and Logging In](https://github.com/spencermcghin/mush_test/wiki/Tools-Needed-and-How-to-Connect/) **(You are here)**
 * [MUSHing 101](https://github.com/spencermcghin/mush_test/wiki/MUSHing-101/)
 * [Character Creation (Chargen)](https://github.com/spencermcghin/mush_test/wiki/Character-Creation/)
 * [The World Beyond Chargen](https://github.com/spencermcghin/mush_test/wiki/The-World-Beyond-Chargen/)
