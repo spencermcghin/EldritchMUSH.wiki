@@ -69,7 +69,9 @@ Staff will be running various NPCs throughout the weekend and they will come in 
 4. Don’t run through the exits and grid without stopping and posing, giving characters a fair time to respond. Your character is moving through the virtual world and if players are present you should "pose" coming through the room and give them time to respond. They may wave to you or they may go about their own business, but give them that chance!
 5. Don’t go out of character if you can help it, or keep OOG comments to Discord or private "tells" (find more about "telling" in the [MUSHing 101](https://github.com/spencermcghin/mush_test/wiki/MUSHing-101/) section). If you do go "Out Of Character", be clear in your pose or text that what you are saying is out of character.
 
-Here are some other good resources for MUSH do's and don't's as well as etiquette: [http://www.virtualworldlets.net/Resources/Hosted/Resource.php?Name=RoleplayEtiquette https://www.yuriba.com/tjerk](http://www.virtualworldlets.net/Resources/Hosted/Resource.php?Name=RoleplayEtiquette https://www.yuriba.com/tjerk)
+Here are some other good resources for MUSH do's and don't's as well as etiquette:
+* [http://www.virtualworldlets.net/Resources/Hosted/Resource.php?Name=RoleplayEtiquette](http://www.virtualworldlets.net/Resources/Hosted/Resource.php?Name=RoleplayEtiquette)
+* [https://www.yuriba.com/tjerk](https://www.yuriba.com/tjerk)
 
 ***
 
