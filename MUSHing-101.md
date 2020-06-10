@@ -33,7 +33,7 @@ If you wish to speak on the game, you'll type the following.
 
 > ![Mudlet Say Command Success](images/MudletSayCommandSuccess.png)
 
-### Posing
+## Posing
 To emit an action you would like your character to do, you'll type the following.
 
 **_pose \<Action your would like to take\>_**
