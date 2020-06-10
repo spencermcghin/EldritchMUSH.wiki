@@ -56,3 +56,4 @@ Here are some links for additional reading about MUSHes:
 * [https://www.westeros.org/BoD/FAQ/Entry/What_is_a_MUSH](https://www.westeros.org/BoD/FAQ/Entry/What_is_a_MUSH)
 
 ***
+**Next Section:** [Tools Needed, Connecting, and Logging In](https://github.com/spencermcghin/mush_test/wiki/Tools-Needed,-Connecting,-and-Logging-In)
