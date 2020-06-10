@@ -24,6 +24,48 @@ Before we go into a great amount of detail, let's go over the basics of what you
 ### Pro-Tip
 Before you start typing in the game, we recommend that you navigate to your **Profile Preferences** in Mudlet and set your options for **Input** to look like the following. Otherwise, your text is going to repeat in the display and linger in the typing area. It can get annoying.
 
+## Speaking
+If you wish to speak on the game, you'll type the following.
+
+**_say \<Text you'd like to say here\>_**
+
+> ![Mudlet Say Command](images/MudletSayCommand.png)
+
+> ![Mudlet Say Command Success](images/MudletSayCommandSuccess.png)
+
+### Posing
+To emit an action you would like your character to do, you'll type the following.
+
+**_pose \<Action your would like to take\>_**
+
+> ![Mudlet Pose Command](images/MudletPoseCommand.png)
+
+> ![Mudlet Pose Command Success](images/MudletPoseCommandSuccess.png)
+
+You can also combine posing and speaking with the pose command.
+
+> ![Mudlet Pose And Say Command](images/MudletPoseAndSayCommand.png)
+
+> ![Mudlet Pose And Say Command Success](images/MudletPoseAndSayCommandSuccess.png)
+
+## WHO
+The WHO command will tell you WHO's online currently. It will also tell you how idle they are since their last command, as well as how long they've been connected to the game. This is generally used to find your friends online.
+
+> ![Mudlet WHO Command](images/MudletWHOCommand.png)
+
+## Paging
+Paging is used to send a private message to someone. That person does not have to be in the room with you or even logged in. If they are offline, the player will get the message when they log back in. You can use one of two commands to send private messages to other players.
+
+**_page \<Message you'd like to send\>_**
+**_tell \<Message you'd like to send\>_**
+
+> ![Mudlet Page Command](images/MudletPageCommand.png)
+
+***
+
+### Pro-Tip
+One of the more useful advanced commands in Mudlet is the ability to recall past commands that you executed. You can cycle through them by hitting the up and down arrow keys on your keyboard.
+
 ***
 
 ### Previous Section
