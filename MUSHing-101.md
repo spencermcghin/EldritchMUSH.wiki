@@ -64,7 +64,7 @@ Paging is used to send a private message to someone. That person does not have t
 > ![Mudlet Page Command](images/MudletPageCommand.png)
 
 ## Looking
-The look command returns descriptions of objects that you specify as your target. Generally, the description of a room, as well as the objects and people within that room, will be given to you when you enter it. However, if you ever want it to be repeated to you, you can type the following command.
+The look command returns descriptions of objects that you specify as your target. Generally, the description of a room, as well as the objects and people within that room, will be given to you when you enter it (for more details about this, visit the [The World Beyond Chargen](https://github.com/spencermcghin/mush_test/wiki/The-World-Beyond-Chargen/) section). However, if you ever want it to be repeated to you, you can type the following command.
 
 **_look here_** or simply, **_look_**
 
