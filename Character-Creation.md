@@ -106,19 +106,66 @@ For example, **_settracking 3_** will set your tracking to level 3. If you made 
 ### Combat Stats
 **setweaponvalue**
 * Possible Values: 0, 1, 2, 3, 4
-* Sets your Weapon Quality score between 0 and 4 (See the MUSH Combat section of this Wiki for more details)
+* Sets your Weapon Quality score between 0 and 4 (See the [MUSH Combat](https://github.com/spencermcghin/mush_test/wiki/MUSH-Combat/) section of this Wiki for more details).
   * setweaponvalue 0 - No weapon; fists only
   * setweaponvalue 1 - Iron Weapons
   * setweaponvalue 2 - Hardened Iron Weapons
   * setweaponvalue 3 - Steel Weapons
   * setweaponvalue 4 - Masterwork Weapons
 
-setarmorvalue: Sets your Armor score. This varies on the quality of your armor.
+**setarmorvalue**
+* Possible Values: 0, 1, 2, 3, 4, 5, 6, 7, 8
+* Sets your Armor score between 0 and 8.
+* Below is a chart that references what your armor should be, based on the type and quality of your gear.
+
+> ![Armor Table](images/ArmorTable.png)
+
+**settough**
+* Possible Values: 0, 1, 2, 3, 4, 5
+* Sets your Tough score between 1 and 5.
+
+**setshield**
+* Possible Values: 0, 1, 2, 3, 4
+* Sets your Shield score between 0 and 4.
+  * setshield 0 - No shield
+  * setshield 1 - Iron Shield
+  * setshield 2 - Hardened Iron Shield
+  * setshield 3 - Steel Shield
+  * setshield 4 - Masterwork Shield
+
+## Character Sheet
+You can see your character sheet by typing the following command.
+
+**_charsheet_**
+
+> ![Mudlet Character Sheet](images/MudletCharacterSheet.png)
+
+## Character Status
+You can see your character status by typing the following command. This essentially a brief version of the character sheet, but it simplifies it to view useful, changeable stats. It will be most useful during combat.
+
+> ![Mudlet Character Status](images/MudletCharacterStatus.png)
+
+## Character Description
+When you "look" at any object or room in the game you type the following command(s).
+
+**_look \<Object Name\>_** or **_look here_**
+
+**Note: You can also just use ‘l’ instead of look. So _l \<object\>_ or _l here_ to look at the room.**
+
+This returns the object’s description. The object’s description is text that you type to describe what the other characters see when they look at that object or character. It can be as long or as short as you like, but generally we recommend it be descriptive enough so that others can tell how old your character is, how they are dressed, and other distinguishing features they might possess.
+
+To set a description for your character, type the following command.
+
+**_desc me = \<Text of your description\>_**
+
+Here is a sample description for a character from House Corveaux.
+
+_desc me = Before you is a young man in his early twenties with a strong jawline and handsome features. Fine locks of blond hair cascade down over his shoulders and are a sharp contrast to his deep green eyes. He wears a tunic that is the color of blue and gold, the heraldry of House Corveaux._
 
 ***
 
 ### Pro-Tip
-One of the more useful advanced commands in Mudlet is the ability to recall past commands that you executed. You can cycle through them by hitting the up and down arrow keys on your keyboard.
+If you want to get fancy, Eldritch MUSH supports colors in ANSI and XTERM 256. More details can be found here: [https://github.com/evennia/evennia/wiki/TextTags](https://github.com/evennia/evennia/wiki/TextTags)
 
 ***
 
