@@ -21,7 +21,7 @@ In this section you will find:
 
 ***
 
-### What tools do I need to participate in Eldritch MUSH?
+## What tools do I need to participate in Eldritch MUSH?
 You will need a MUSH/MUD client and Discord.
 
 ### Mudlet 4.8.2
@@ -39,7 +39,7 @@ Many of you might already be familiar with Discord, so we won't go into great de
 You can find the Eldritch MUSH Discord channel here:
 **<Insert Link>**
 
-### How do I connect to Eldritch MUSH?
+## How do I connect to Eldritch MUSH?
 In Mudlet, navigate to the Connect option at the top right of the window.
 
 ![MudletConnect](https://imgur.com/DXrAUF7)
