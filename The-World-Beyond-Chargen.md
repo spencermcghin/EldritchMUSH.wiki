@@ -16,7 +16,7 @@
 * Exits
 * Objects and Players
 * Interacting with Players
-* Interacting with Object
+* Interacting with Objects
 * NPCs
 * MUSHing Etiquette
 
