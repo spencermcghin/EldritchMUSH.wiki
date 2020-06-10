@@ -63,7 +63,7 @@ You should now be connected to the game.
 ### Creating a Character
 You can now type in your character name and a password of your choosing. This will be the character name you'll be using when you are roleplaying on the Eldritch MUSH.
 
-_create <Character Name> <Password>_
+**_create \<Character Name\> \<Password\>_**
 
 > ![Mudlet Create Character](images/MudletCreateCharacter.png)
 
@@ -74,7 +74,7 @@ If account creation was successful, the following message will appear.
 
 Now type the following to log in to the server.
 
-_connect <Character Name> <Password>_
+**_connect \<Character Name\> \<Password\>_**
 
 > ![Mudlet Connect Character](images/MudletConnectCharacter.png)
 
