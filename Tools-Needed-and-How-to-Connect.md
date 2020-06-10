@@ -42,4 +42,4 @@ You can find the Eldritch MUSH Discord channel here:
 ## How do I connect to Eldritch MUSH?
 In Mudlet, navigate to the Connect option at the top right of the window.
 
-<img src="wiki_images/gitCloneGif.gif"/>
+![MudletConnect](images/MudletConnect.png)
