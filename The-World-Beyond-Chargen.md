@@ -3,7 +3,7 @@
 * [Tools Needed, Connecting, and Logging In](https://github.com/spencermcghin/mush_test/wiki/Tools-Needed,-Connecting,-and-Logging-In/)
 * [MUSHing 101](https://github.com/spencermcghin/mush_test/wiki/MUSHing-101/)
 * [Character Creation (Chargen)](https://github.com/spencermcghin/mush_test/wiki/Character-Creation/)
-* [The World Beyond Chargen] **(You are here)**(https://github.com/spencermcghin/mush_test/wiki/The-World-Beyond-Chargen/)
+* [The World Beyond Chargen](https://github.com/spencermcghin/mush_test/wiki/The-World-Beyond-Chargen/) **(You are here)**
 * [MUSH Combat](https://github.com/spencermcghin/mush_test/wiki/MUSH-Combat/)
 * [Command Dictionary](https://github.com/spencermcghin/mush_test/wiki/Command-Dictionary/)
 * [Building Guide](https://github.com/spencermcghin/mush_test/wiki/Building-Guide/)
