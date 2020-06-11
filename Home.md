@@ -22,7 +22,7 @@ Here you will find everything you need to get started on your online Eldritch ad
 ***
 
 ## What is Eldritch?
-Eldritch is a homegrown Live Action Roleplaying game located in the Seattle, WA area. Live, weekend-long events are run approximately once every 3 months. The LARP is limited run, with a story line that will occur over 12 events. As of May 2020, it has run 3 of its 12 events, which means there is still plenty of time for new players to get involved. Eldritch has a website, Facebook page, and subreddit where you can read more about the lore, get involved with the community, and ask questions.
+Eldritch is a homegrown Live Action Roleplaying game located in the Seattle, WA area. Live, weekend-long events are run approximately once every 3 months. The LARP is limited run, with a story line that will occur over 12 events. As of June 2020, it has run 3 of its 12 events, which means there is still plenty of time for new players to get involved. Eldritch has a website, Facebook page, and subreddit where you can read more about the lore, get involved with the community, and ask questions.
 * [Eldritch Website](https://www.eldritchlarp.com/)
 * [Eldritch Facebook Page](https://www.facebook.com/groups/eldritchlarp)
 * [Eldritch Subreddit](https://www.reddit.com/r/EldritchLarp/)
