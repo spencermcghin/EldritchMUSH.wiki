@@ -36,7 +36,7 @@ These are supplied later on this page, along with how exactly to connect using M
 
 * Server Address
   * 52.39.206.232
-* Port: 
+* Port
   * 4000
 
 ### Discord
