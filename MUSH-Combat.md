@@ -12,7 +12,7 @@
 ***
 
 ### In this section you will find:
-* Combat Basics
+* [Combat Basics](https://github.com/spencermcghin/mush_test/wiki/MUSH-Combat#combat-basics)
   * Armor Value (AV)
   * Weapons and How Attacking Works
   * Determining a Hit
@@ -250,13 +250,11 @@ Most healing commands take the form of the following.
 * This is the only skill which can remove a player’s Wounded condition.
 
 ## Skill Resets
-Skill and tough resets will follow the normal day and reset at 12 and 12. Since this game won’t be running long enough for 2 skill resets, players will only get 1 reset during the MUSH time period. 
-
-Remember that Tough also only refreshes on a 12 hour cool-down so there is no way to restore Tough, save through the following methods. Once tough is exhausted it is out for the entire game period.
-
-Tough can be restored via:
-* Resist
-* Battlefield Commander
+Because the Eldritch MUSH event is taking place over a shorter time period than the normal, live LARP events, there will be no skill refreshes during the event. This means that once your active marshal skills and tough levels are depleted, they cannot be regained during the game period. The following skills can be regained by various means while in play:
+* Tough can be regained through the use of the Resist or Battlefield Commander skills.
+* Body can be regained by Resist or by being healed.
+* Shield value can be regained by roleplaying with a blacksmith that they are repairing your shield.
+* Armor value can be regained by roleplaying with a blacksmith that they are repairing your armor.
 
 ## Rolling Dice
 While most of the dice rolling for combat happens automatically, if you ever need to roll a dice, the MUSH has a command for that. The following is the basic dice rolling command.
