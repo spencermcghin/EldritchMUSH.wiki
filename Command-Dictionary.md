@@ -46,8 +46,15 @@ The following commands can be used by characters at any time, in any location.
 
 * **strike \<target\>** - When your character is ready for combat (see **setmelee**), they can strike another character or NPC with a melee weapon or fists. Striking is a basic hit and a die roll is performed to determine whether or not the hit was successful. If successful, damage will be applied to the target that was struck.
   * Aliases: **hit**, **slash**, **bash**, **punch**
+  * Damage:
+    * 1 if one-handed
+    * 2 if two-handed
+  * Damage is applied to the target first to their shield (if they have one equipped), then armor, then tough, then body.
 
 * **shoot \<target\>** - If your character is equipped with a bow (see **setbow**), they can shoot another user, NPC, or thing with a bow. A die roll is performed to determine whether or not the shot was successful. If successful, damage will be applied to the object that was struck.
+  * Penalty to attack roll: -2
+  * Damage: 1
+  * Damage is applied directly to the body of the target, if the attack was successful.
 
 * **settough <#>** - Sets the tough level of your character. Used as a variable in determining total Armor Value.
 
