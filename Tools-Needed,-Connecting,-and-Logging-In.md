@@ -12,7 +12,7 @@
 ***
 
 ### In this section you will find:
-* [Tools](https://github.com/spencermcghin/mush_test/wiki/Tools-Needed,-Connecting,-and-Logging-In)
+* [Tools](https://github.com/spencermcghin/mush_test/wiki/Tools-Needed,-Connecting,-and-Logging-In#what-tools-do-i-need-to-participate-in-eldritch-mush)
   * [Mudlet](https://github.com/spencermcghin/mush_test/wiki/Tools-Needed,-Connecting,-and-Logging-In#mudlet-482)
   * [Discord](https://github.com/spencermcghin/mush_test/wiki/Tools-Needed,-Connecting,-and-Logging-In#discord)
 * [How do I connect to Eldritch MUSH?](https://github.com/spencermcghin/mush_test/wiki/Tools-Needed,-Connecting,-and-Logging-In#how-do-i-connect-to-eldritch-mush)
