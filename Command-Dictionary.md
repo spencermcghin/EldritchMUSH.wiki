@@ -66,7 +66,7 @@ The following commands can be used by characters at any time, in any location.
     * 3 - Sets a weapon value of 3 to your character. This equates to a level 2 (Steel) melee weapon (one-handed or two-handed) or a level 2 bow.
     * 4 - Sets a weapon value of 4 to your character. This equates to a level 3 (Masterwork) melee weapon (one-handed or two-handed) or a level 3 bow.
 
-* **shoot \<target\>** - If your character is equipped with a bow (see **setbow**), they can shoot another user, NPC, or thing with a bow. A die roll is performed to determine whether or not the shot was successful. If successful, damage will be applied to the object that was struck.
+* **shoot \<target\>** - If your character is equipped with a bow (see **setbow**), they can shoot another characer or NPC. A die roll is performed to determine whether or not the shot was successful. If successful, damage will be applied to the object that was struck.
   * Penalty to attack roll: -2
   * Damage: 1
   * Damage is applied directly to the body of the target, if the attack was successful.
@@ -74,25 +74,40 @@ The following commands can be used by characters at any time, in any location.
 * **strike \<target\>** - When your character is ready for combat (see **setmelee**), they can strike another character or NPC with a melee weapon or fists. Striking is a basic hit and a die roll is performed to determine whether or not the hit was successful. If successful, damage will be applied to the target that was struck.
   * Aliases: **hit**, **slash**, **bash**, **punch**
   * Damage:
-    * 1 if one-handed
+    * 1 if one-handed or using fists
     * 2 if two-handed
   * Damage is applied to the target first to their shield (if they have one equipped), then armor, then tough, then body.
 
 ## Character Generation Commands
-The following commands can only be used in the character generation room, **Chargen**. Once the character has entered the game from this room, they cannot use these commands.
+The following commands can only be used in the character generation room, **Chargen**. Once the character has entered the game from this room, they can no longer use these commands.
 
 #### General Skills
+* **setmasterofarms \<level\>** - Sets your level of Master of Arms. This score is used in determining your attack roll in combat.
+  * Possible Values:
+    * 0 - A 1d6 is used for your attack roll
+    * 1 - A 1d10 is used for your attack roll
+    * 2 - 2d6 is used for your attack roll
+    * 3 - 2d8 is used for your attack roll
+
+* **setmedicine \<level\>** - Sets your level of Medicine.
+  * Possible Values: 0, 1, 2, 3
+  * Your level of medicine is equivalent to how many points of body you can restore during one round of combat.
+  * Medicine can only be applied to characters who are in the Bleeding state (their body value is between 0 and -2).
+  * Medicine can only heal a character up to body value 1.
+  * Medicine does not heal the wounded state.
+
 * **setperception \<level\>** - Sets your level of perception. This will reveal secret information in rooms and on objects.
   * Possible Values: 0, 1, 2, 3
 
+* **setstabilize \<level\>** - Sets your level of stabilize.
+  * Possible Values: 0, 1, 2, 3
+  * Your level of stabilize is equivalent to how many points of body you can restore during one round of combat.
+  * Stabilize can be applied to characters who are in the Bleeding **OR** Dying state (their body value is between 0 and -6).
+  * Stabilize can only heal a character up to body value 1.
+  * Stabilize does not heal the wounded state.
+
 * **settracking \<level\>** - Sets your level of tracking. This will reveal secret information in rooms and on objects.
   * Possible Values: 0, 1, 2, 3
-
-* **setmasterofarms \<level\>** - Sets your level of master of arms. This score is used to determine your attack score in game when in combat.
-
-* **setmedicine \<level\>** - Sets level of medicine.
-
-* **setstabilize \<level\>** - Sets level of stabilize.
 
 * **setwyldinghand \<level\>** - Sets level of the wylding hand skill. This score is used to determine your attack score in game when in combat.
 
