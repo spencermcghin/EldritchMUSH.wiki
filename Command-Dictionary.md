@@ -206,7 +206,12 @@ In addition to the general character commands seen above, the following commands
   * Stabilize can only heal a character up to body value 1.
   * Stabilize does not heal the wounded state.
 
-* **setwyldinghand \<level\>** - Sets level of the wylding hand skill. This score is used to determine your attack score in game when in combat.
+* **setwyldinghand \<level\>** - Sets your level of the wylding hand skill. This score is used in determining your attack roll in combat. This works the same as Master of Arms, but allows the character to use their fists, instead of a weapon.
+  * Possible Values:
+    * 0 - A 1d6 is used for your attack roll
+    * 1 - A 1d10 is used for your attack roll
+    * 2 - 2d6 is used for your attack roll
+    * 3 - 2d8 is used for your attack roll
 
 ## Combat Commands
 
