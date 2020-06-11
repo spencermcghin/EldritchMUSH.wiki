@@ -22,18 +22,62 @@ For example, a user can type "hit \<target\>", "punch \<target\>", "bash \<targe
 
 ***
 
-
+### In this section you will find:
+* [General Character Commands](#general-character-commands)
+  * [General Actions](#general-actions)
+  * [Skill or Value Setters](#skill-or-value-setters)
+* [Character Generation Commands](#character-generation-commands)
+  * [Generalist Skills](#generalist-skills)
+  * [Professions Skills](#professions-skills)
+* [Combat Commands](#combat-commands)
+  * [Offensive Commands](#offensive-commands)
+  * [Defensive Commands](#defensive-commands)
+* [Healing Commands](#healing-commands)
 
 ***
 
 ## General Character Commands
 The following commands can be used by characters at any time, in any location.
 
+### General Actions
 * **charsheet** - View your character's full skill and status list.
   * Aliases: **sheet**, **char sheet**, **character sheet**, **view sheet**
 
 * **charstatus** - View a brief summary of your character's combat status.
   * Aliases: **status**, **char status**, **character status**, **view status**
+
+* **dice \<dice to roll\>** - Roll a dice of your choosing. 
+  * Examples:
+    * _dice 1d6_
+    * _dice 1d6+4_
+
+* **drop \<target\>** - Drop an object, if it is in your inventory.
+
+* **get \<target\>** - Pick up an object, if possible.
+
+* **give \<object\> \<target\>** - Give an object to another character.
+
+* **inv** - View your inventory, if you have picked up objects.
+
+* **look** or **look \<target\>** - Look at a room, object, or character and receive a description about them.
+
+* **page \<target\> = \<Message you want to say\>** - Sends a private message to another user, even if you are not in the same location as them.
+  * Aliases: **tell**
+
+* **push button** - If you are in a room with an ornate wooden box, you can push the button on the box and something will happen.
+  * Aliases: **push**, **button**, **press button**
+
+* **say \<Text you want to say\>** - Speak to the room you are currently located in; say something that your character would say.
+
+* **smile** or **smile \<target\>** - Emote to the room that your character is smiling, or smiling at someone in particular.
+  * Aliases: **smile at**, **grin**, **grin at**
+
+* **pose \<Action that you want to perform\>** - Pose or "emote" something to the room that your character would do or is doing. Can be combined with saying something by describing an action and using quotes to describe what your character is saying during the action.
+
+* **whisper \<target\> = \<Message you want to say\>** - Whispers a private message to another character or characters in the same location (room) as you.
+  * To send the same message to multiple characters: **whisper \<target 1\>, \<target 2\>, ... = \<Message\>**
+
+### Skill or Value Setters
 
 * **setarmorvalue \<value\>** - Sets level of the armor your character wears. This is used to determine how many points it adds to your total Armor Value.
   * Possible Values: 0 - 8, dependent on the type of armor your character wears.
@@ -76,18 +120,6 @@ The following commands can be used by characters at any time, in any location.
     * 3 - Sets a weapon value of 3 to your character. This equates to a level 2 (Steel) melee weapon (one-handed or two-handed) or a level 2 bow.
     * 4 - Sets a weapon value of 4 to your character. This equates to a level 3 (Masterwork) melee weapon (one-handed or two-handed) or a level 3 bow.
 
-* **shoot \<target\>** - If your character is equipped with a bow (see **setbow**), they can shoot another characer or NPC. A die roll is performed to determine whether or not the shot was successful. If successful, damage will be applied to the object that was struck.
-  * Penalty to attack roll: -2
-  * Damage: 1
-  * Damage is applied directly to the body of the target, if the attack was successful.
-
-* **strike \<target\>** - When your character is ready for combat (see **setmelee**), they can strike another character or NPC with a melee weapon or fists. Striking is a basic hit and a die roll is performed to determine whether or not the hit was successful. If successful, damage will be applied to the target that was struck.
-  * Aliases: **hit**, **slash**, **bash**, **punch**
-  * Damage:
-    * 1 if one-handed or using fists
-    * 2 if two-handed
-  * Damage is applied to the target first to their shield (if they have one equipped), then armor, then tough, then body.
-
 ## Character Generation Commands
 In addition to the general character commands seen above, the following commands can only be used in the character generation room, **Chargen**. Once the character has entered the game from this room, they can no longer use these commands.
 
@@ -119,7 +151,6 @@ In addition to the general character commands seen above, the following commands
 
 * **setresist \<value\>** - Sets level of the Resist skill. You will be limited to this number during the course of play, or for the day. Resist adds one point to your total body value and negates the effects of an active martial skill. Do not need to roll for hit success using this attack.
   * Possible Values: 0, 1, 2, 3, 4, 5
-  * 
 
 * **setdisarm \<level\>** - Sets level of the disarm skill. You will be limited to this number during the course of play, or for the day. Resist adds one point to your total body value and may make your opponent lose their turn next round.
 
@@ -134,8 +165,24 @@ In addition to the general character commands seen above, the following commands
 
 * **setwyldinghand \<level\>** - Sets level of the wylding hand skill. This score is used to determine your attack score in game when in combat.
 
-### Active Martial Skills
-Unless otherwise noted, you will need to roll an attack roll to determine success of the attack. This is done by using the corresponding command.
+## Combat Commands
+
+### Offensive Commands
+* **shoot \<target\>** - If your character is equipped with a bow (see **setbow**), they can shoot another characer or NPC. A die roll is performed to determine whether or not the shot was successful. If successful, damage will be applied to the object that was struck.
+  * Penalty to attack roll: -2
+  * Damage: 1
+  * Damage is applied directly to the body of the target, if the attack was successful.
+
+* **strike \<target\>** - When your character is ready for combat (see **setmelee**), they can strike another character or NPC with a melee weapon or fists. Striking is a basic hit and a die roll is performed to determine whether or not the hit was successful. If successful, damage will be applied to the target that was struck.
+  * Aliases: **hit**, **slash**, **bash**, **punch**
+  * Damage:
+    * 1 if one-handed or using fists
+    * 2 if two-handed
+  * Damage is applied to the target first to their shield (if they have one equipped), then armor, then tough, then body.
+
+### Defensive Commands
+
+## Healing Commands
 
 * **medicine <target>** - Target of the skill gains one body point per use until they are at 1 body. This ability will not allow the target to go over 1 body point. Note that using this effect will set the weakness condition on the target. Only works while target's body between -3 and 0.
 
