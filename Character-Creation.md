@@ -122,7 +122,7 @@ For example, **_settracking 3_** will set your tracking to level 3. If you made 
 
 **settough**
 * Possible Values: 0, 1, 2, 3, 4, 5
-* Sets your Tough score between 1 and 5.
+* Sets your Tough score between 0 and 5.
 
 **setshield**
 * Possible Values: 0, 1, 2, 3, 4
