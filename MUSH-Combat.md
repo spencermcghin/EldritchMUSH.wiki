@@ -99,7 +99,7 @@ In order to use a weapon, you must first pick up or "equip" your weapon or bow. 
 * Equip or unequip a weapon or their fists.
 * Disengage from combat and attempt to flee.
 * Attack one target with any valid attack once with either a two handed or one handed weapon.
-* Attack one target with a basic strike twice, if they wield two one handed weapons and no shield. 
+* Attack one target with a basic strike twice, if they wield two, one-handed weapons and no shield. 
   * Note: Double wielding two one-handed weapons is indicated by roleplay only. There is no command to indicate that your character is double-wielding; if you say they are, then they are.
 * Shoot one target with a bow once.
 
