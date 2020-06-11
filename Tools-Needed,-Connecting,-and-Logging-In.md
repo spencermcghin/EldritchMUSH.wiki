@@ -12,12 +12,12 @@
 ***
 
 ### In this section you will find:
-* Tools
-  * Mudlet
-  * Discord
-* How do I connect to Eldritch MUSH?
-* Creating a Character
-* Logging In
+* [Tools](https://github.com/spencermcghin/mush_test/wiki/Tools-Needed,-Connecting,-and-Logging-In)
+  * [Mudlet](https://github.com/spencermcghin/mush_test/wiki/Tools-Needed,-Connecting,-and-Logging-In#mudlet-482)
+  * [Discord](https://github.com/spencermcghin/mush_test/wiki/Tools-Needed,-Connecting,-and-Logging-In#discord)
+* [How do I connect to Eldritch MUSH?](https://github.com/spencermcghin/mush_test/wiki/Tools-Needed,-Connecting,-and-Logging-In#how-do-i-connect-to-eldritch-mush)
+* [Creating a Character](https://github.com/spencermcghin/mush_test/wiki/Tools-Needed,-Connecting,-and-Logging-In#creating-a-character)
+* [Logging In](https://github.com/spencermcghin/mush_test/wiki/Tools-Needed,-Connecting,-and-Logging-In#logging-in)
 
 ***
 
