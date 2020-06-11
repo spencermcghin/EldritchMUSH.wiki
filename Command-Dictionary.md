@@ -56,7 +56,7 @@ The following commands can be used by characters at any time, in any location.
 * **settough <#>** - Sets the tough level of your character. Used as a variable in determining total Armor Value.
   * Possible Values: 0, 1, 2, 3, 4, 5
   * Once lost, Tough cannot be regained via Skill Refresh.
-  * Tough can only be recovered by use of the Rally or Battlefield Commander skills.
+  * Tough can only be recovered by use of the Rally or Battlefield Commander skills. If you are in a room in which another character uses one of these two skills, you will be prompted to manually update your tough value using this command.
 
 * **setweaponvalue <#>** - 
   * Possible Values:  
