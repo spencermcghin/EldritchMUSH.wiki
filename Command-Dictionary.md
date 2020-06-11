@@ -268,4 +268,10 @@ In addition to the general character commands seen above, the following commands
   * This ability will not allow the target to go over 1 body point. 
   * Does not heal the wounded state.
 
-### 
+***
+
+### Previous Section
+* [MUSH Combat](https://github.com/spencermcghin/mush_test/wiki/MUSH-Combat/)
+
+### Next Section
+* [Building Guide (Coming Soon)](https://github.com/spencermcghin/mush_test/wiki/Building-Guide/)
