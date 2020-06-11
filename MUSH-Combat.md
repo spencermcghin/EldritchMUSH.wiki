@@ -7,7 +7,7 @@
 * [MUSH Combat](https://github.com/spencermcghin/mush_test/wiki/MUSH-Combat/) **(You are here)**
 * [Command Dictionary (In Progress)](https://github.com/spencermcghin/mush_test/wiki/Command-Dictionary/)
 * [Building Guide (Coming Soon)](https://github.com/spencermcghin/mush_test/wiki/Building-Guide/)
-* [FAQ (In Progress)](https://github.com/spencermcghin/mush_test/wiki/FAQ/)
+* [FAQ](https://github.com/spencermcghin/mush_test/wiki/FAQ/)
 
 ***
 
