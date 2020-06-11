@@ -13,21 +13,21 @@
 
 ### In this section you will find:
 * [Combat Basics](https://github.com/spencermcghin/mush_test/wiki/MUSH-Combat#combat-basics)
-  * Armor Value (AV)
-  * Weapons and How Attacking Works
-  * Determining a Hit
-  * Basic Attack Commands
-  * Special Attack Commands
-  * Defensive Commands
-* Taking Damage
-  * Bleeding
-  * Dying
-  * Death
-  * Attacking Bleeding and Dying Characters
-  * Wounded State
-* Healing Wounds
-* Skill Resets
-* Rolling Dice
+  * [Armor Value (AV)](https://github.com/spencermcghin/mush_test/wiki/MUSH-Combat#armor-value-av)
+  * [Weapons and How Attacking Works](https://github.com/spencermcghin/mush_test/wiki/MUSH-Combat#weapons-and-how-attacking-works)
+  * [Determining a Hit](https://github.com/spencermcghin/mush_test/wiki/MUSH-Combat#determining-a-hit)
+  * [Basic Attack Commands](https://github.com/spencermcghin/mush_test/wiki/MUSH-Combat#basic-attack-commands)
+  * [Special Attack Commands](https://github.com/spencermcghin/mush_test/wiki/MUSH-Combat#special-attack-commands)
+  * [Defensive Commands](https://github.com/spencermcghin/mush_test/wiki/MUSH-Combat#defensive-commands)
+* [Taking Damage](https://github.com/spencermcghin/mush_test/wiki/MUSH-Combat#taking-damage)
+  * [Bleeding](https://github.com/spencermcghin/mush_test/wiki/MUSH-Combat#bleeding)
+  * [Dying](https://github.com/spencermcghin/mush_test/wiki/MUSH-Combat#dying)
+  * [Death](https://github.com/spencermcghin/mush_test/wiki/MUSH-Combat#death)
+  * [Attacking Bleeding and Dying Characters](https://github.com/spencermcghin/mush_test/wiki/MUSH-Combat#attacking-bleeding-and-dying-characters)
+  * [Wounded State](https://github.com/spencermcghin/mush_test/wiki/MUSH-Combat#wounded-state)
+* [Healing Wounds](https://github.com/spencermcghin/mush_test/wiki/MUSH-Combat#healing-wounds)
+* [Skill Resets](https://github.com/spencermcghin/mush_test/wiki/MUSH-Combat#skill-resets)
+* [Rolling Dice](https://github.com/spencermcghin/mush_test/wiki/MUSH-Combat#rolling-dice)
 
 ***
 
