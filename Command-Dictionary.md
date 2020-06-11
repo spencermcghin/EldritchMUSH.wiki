@@ -7,7 +7,7 @@
 * [MUSH Combat](https://github.com/spencermcghin/mush_test/wiki/MUSH-Combat/)
 * [Command Dictionary (In Progress)](https://github.com/spencermcghin/mush_test/wiki/Command-Dictionary/) **(You are here)**
 * [Building Guide (Coming Soon)](https://github.com/spencermcghin/mush_test/wiki/Building-Guide/)
-* [FAQ (In Progress)](https://github.com/spencermcghin/mush_test/wiki/FAQ/)
+* [FAQ](https://github.com/spencermcghin/mush_test/wiki/FAQ/)
 
 ## How to use this guide
 Below, you will find a list of commands available to you during your adventures in the Eldritch MUSH.
