@@ -46,7 +46,7 @@ Discord's download can be found here:
 Many of you might already be familiar with Discord, so we won't go into great detail about it. Basically, it's a messaging and voice client that is widely used, especially in the gaming community.
 
 You can find the Eldritch MUSH Discord channel here:
-**<Insert Link>**
+[Discord Invite Link](https://discord.gg/eAFmpe)
 
 **Chat Channels**
 * **General Text**
