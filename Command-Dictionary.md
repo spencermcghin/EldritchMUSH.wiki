@@ -29,8 +29,11 @@ The following commands can be used by characters at any time, in any location.
 * **charstatus** - View a brief summary of your character's combat status.
   * Aliases: **status**, **char status**, **character status**, **view status**
 
-* **setbody <#>** - Sets the body value of your character. All characters start with body 3 by default. Note that bow and cleave attacks will be applied directly to your character's body. Body value can be recovered by being healed. In our round based combat, you may be asked by the DM to set your body value manually using this command. In other cases, such as being subject to a "strike", your body value will be automatically re-calculated.
+* **setbody <#>** - Sets the body value of your character. All characters start with body 3 by default.
   * Possible Values: Between -6 and 3
+  * Note that bow and cleave attacks will be applied directly to your character's body.
+  * Body value can be recovered by being healed.
+  * In our round based combat, you may be asked by the DM to set your body value manually using this command. In other cases, such as being subject to a "strike", your body value will be automatically re-calculated.
 
 * **setbow <#>** - You must equip a bow before you are able to use the shoot command. This command allows you to equip or unequip a bow. You will not be able to equip a melee weapon if this is set to 1.
   * Possible Values:  
