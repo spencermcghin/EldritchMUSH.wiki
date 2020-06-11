@@ -61,7 +61,7 @@ You can find the Eldritch MUSH Discord channel here:
   * This is a dedicated OOG channel that will be person’d by a staffer during the event. They will be there to help you answer your questions and solve problems!
 
 ## How do I connect to Eldritch MUSH?
-In Mudlet, navigate to the **Connect** option at the top right of the window.
+In Mudlet, navigate to the **Connect** option at the top left of the window.
 
 > ![Mudlet Connect](images/MudletConnect.png)
 
