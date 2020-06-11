@@ -9,9 +9,9 @@ Here you will find everything you need to get started on your online Eldritch ad
 * [Character Creation (Chargen)](https://github.com/spencermcghin/mush_test/wiki/Character-Creation/)
 * [The World Beyond Chargen](https://github.com/spencermcghin/mush_test/wiki/The-World-Beyond-Chargen/)
 * [MUSH Combat](https://github.com/spencermcghin/mush_test/wiki/MUSH-Combat/)
-* [Command Dictionary](https://github.com/spencermcghin/mush_test/wiki/Command-Dictionary/)
-* [Building Guide](https://github.com/spencermcghin/mush_test/wiki/Building-Guide/)
-* [FAQ](https://github.com/spencermcghin/mush_test/wiki/FAQ/)
+* [Command Dictionary (In Progress)](https://github.com/spencermcghin/mush_test/wiki/Command-Dictionary/)
+* [Building Guide (Coming Soon)](https://github.com/spencermcghin/mush_test/wiki/Building-Guide/)
+* [FAQ (In Progress)](https://github.com/spencermcghin/mush_test/wiki/FAQ/)
 
 ***
 
