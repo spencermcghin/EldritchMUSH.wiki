@@ -7,6 +7,6 @@
 * [MUSH Combat](https://github.com/spencermcghin/mush_test/wiki/MUSH-Combat/)
 * [Command Dictionary (In Progress)](https://github.com/spencermcghin/mush_test/wiki/Command-Dictionary/)
 * [Building Guide (Coming Soon)](https://github.com/spencermcghin/mush_test/wiki/Building-Guide/) **(You are here)**
-* [FAQ (In Progress)](https://github.com/spencermcghin/mush_test/wiki/FAQ/)
+* [FAQ](https://github.com/spencermcghin/mush_test/wiki/FAQ/)
 
 This page is intended to be a guide for players who wish to continue building the Eldritch MUSH world. We'll have more information for you at a later date!
