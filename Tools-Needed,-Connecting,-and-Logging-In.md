@@ -31,11 +31,12 @@ The MUSH client the Eldritch team recommends is Mudlet. You can download it at t
 Mudlet supports almost all operating systems, including Mac, and also supports a Discord integration.
 
 **Connection Details**
+
 These are supplied later on this page, along with how exactly to connect using Mudlet. But if you are already familiar with Mudlet, you can find the Eldritch MUSH connection details below.
 
 * Server Address
   * 52.39.206.232
-Port: 
+* Port: 
   * 4000
 
 ### Discord
@@ -48,15 +49,15 @@ You can find the Eldritch MUSH Discord channel here:
 **<Insert Link>**
 
 **Chat Channels**
-* General Text
+* **General Text**
   * This is an OOG channel for players to hang out and chat. Great place to maybe find roleplay opportunities or work things out with other players. 
 
 **Voice Channels**
-* Tables
+* **Tables**
   * As an option for roleplaying in voice, we are making the tables in Ash’s Rest be voice chat optional. Players can join the Discord channel and pose that their characters are seated in the tavern.
-* Private Rooms
+* **Private Rooms**
   * We will make a couple of rooms for players to have private voice chat meetings with other players. This isn’t a defined player space but the players should have their characters someplace in the in-game space that the meeting is taking place.
-* Staff Help
+* **Staff Help**
   * This is a dedicated OOG channel that will be person’d by a staffer during the event. They will be there to help you answer your questions and solve problems!
 
 ## How do I connect to Eldritch MUSH?
