@@ -44,7 +44,7 @@ The following commands can be used by characters at any time, in any location.
   * 3 - Sets a weapon value of 3 to your character. This equates to a level 2 (Steel) melee weapon (one-handed or two-handed) or a level 2 bow.
   * 4 - Sets a weapon value of 4 to your character. This equates to a level 3 (Masterwork) melee weapon (one-handed or two-handed) or a level 3 bow.
 
-* **strike \<target\>** - When your character is ready for combat (see **setmelee**), they can strike another user, NPC, or thing with a melee weapon. Striking is a basic hit and a die roll is performed to determine whether or not the hit was successful. If successful, damage will be applied to the object that was struck.
+* **strike \<target\>** - When your character is ready for combat (see **setmelee**), they can strike another character or NPC with a melee weapon or fists. Striking is a basic hit and a die roll is performed to determine whether or not the hit was successful. If successful, damage will be applied to the target that was struck.
   * Aliases: **hit**, **slash**, **bash**, **punch**
 
 * **shoot \<target\>** - If your character is equipped with a bow (see **setbow**), they can shoot another user, NPC, or thing with a bow. A die roll is performed to determine whether or not the shot was successful. If successful, damage will be applied to the object that was struck.
