@@ -34,3 +34,7 @@ The answer is always: “As much as we can.” MUSH tends to support plot very w
 ***
 
 ### Previous Section
+* [Building Guide (Coming Soon)](https://github.com/spencermcghin/mush_test/wiki/Building-Guide/)
+
+### Back to Home
+* [Home - What is Eldritch? What is a MUSH?](https://github.com/spencermcghin/mush_test/wiki/Home/)
