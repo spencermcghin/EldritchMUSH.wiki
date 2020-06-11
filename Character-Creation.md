@@ -124,14 +124,14 @@ For example, **_settracking 3_** will set your tracking to level 3. If you made 
 * Possible Values: 0, 1, 2, 3, 4, 5
 * Sets your Tough score between 0 and 5.
 
-**setshield**
+**setshieldvalue**
 * Possible Values: 0, 1, 2, 3, 4
 * Sets your Shield score between 0 and 4.
-  * setshield 0 - No shield
-  * setshield 1 - Iron Shield
-  * setshield 2 - Hardened Iron Shield
-  * setshield 3 - Steel Shield
-  * setshield 4 - Masterwork Shield
+  * setshieldvalue 0 - No shield
+  * setshieldvalue 1 - Iron Shield
+  * setshieldvalue 2 - Hardened Iron Shield
+  * setshieldvalue 3 - Steel Shield
+  * setshieldvalue 4 - Masterwork Shield
 
 ## Character Sheet
 You can see your character sheet by typing the following command.
