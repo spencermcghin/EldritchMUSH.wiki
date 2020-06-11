@@ -1,0 +1,1 @@
+This page is intended to be a guide for players who wish to continue building the Eldritch MUSH world. We'll have more information for you at a later date!
