@@ -18,7 +18,7 @@ For example, if you wish to equip your melee weapon, you would type "setmelee 1"
 
 Sometimes, a command has aliases. This means you can use any of the aliases to perform the same command. These aliases will be denoted as part of the command definition.
 
-For example, a user can type "hit Karen", "punch Karen", "bash Karen", "strike Karen", or "slash Karen", and these will all perform the same exact action.
+For example, a user can type "hit \<target\>", "punch \<target\>", "bash \<target\>", "strike \<target\>", or "slash \<target\>", and these will all perform the same exact action.
 
 ### Character Commands
 The following commands can be used by characters at any time, in any location.
@@ -29,20 +29,20 @@ The following commands can be used by characters at any time, in any location.
 * **charstatus** - View a brief summary of your character's combat status.
   * Aliases: **status**, **char status**, **character status**, **view status**
 
-* **setmelee <#>** - You must equip a weapon/fists before you are able to attack. You will not be able to equip a bow if this is set to 1.
+* **setmelee <#>** - You must equip a weapon/fists before you are able to attack. This command allows you to equip or unequip a melee weapon. You will not be able to equip a bow if this is set to 1.
   * 0 - Unequips your character's weapon or lowers their fists.
   * 1 - Equips your character's weapon or raises their fists.
 
-* **setbow <#>** - You must equip a bow before you are able to use the shoot command. You will not be able to equip a melee weapon if this is set to 1.
+* **setbow <#>** - You must equip a bow before you are able to use the shoot command. This command allows you to equip or unequip a bow. You will not be able to equip a melee weapon if this is set to 1.
   * 0 - Unequips your bow.
   * 1 - Equips your bow.
 
 * **setweaponvalue <#>** - 
   * 0 - Sets a weapon value of 0 to your character. This equates to your character using their fists.
-  * 1 - Sets a weapon value of 0 to your character. This equates to a level 0 melee weapon (one-handed or two-handed) or a level 0 bow.
-  * 2 - Sets a weapon value of 1 to your character. This equates to a level 1 melee weapon (one-handed or two-handed) or a level 1 bow.
-  * 3 - Sets a weapon value of 2 to your character. This equates to a level 2 melee weapon (one-handed or two-handed) or a level 2 bow.
-  * 4 - Sets a weapon value of 3 to your character. This equates to a level 3 melee weapon (one-handed or two-handed) or a level 3 bow.
+  * 1 - Sets a weapon value of 1 to your character. This equates to a level 0 (Iron) melee weapon (one-handed or two-handed) or a level 0 bow.
+  * 2 - Sets a weapon value of 2 to your character. This equates to a level 1 (Hardened Iron) melee weapon (one-handed or two-handed) or a level 1 bow.
+  * 3 - Sets a weapon value of 3 to your character. This equates to a level 2 (Steel) melee weapon (one-handed or two-handed) or a level 2 bow.
+  * 4 - Sets a weapon value of 4 to your character. This equates to a level 3 (Masterwork) melee weapon (one-handed or two-handed) or a level 3 bow.
 
 * **strike \<target\>** - When your character is ready for combat (see **setmelee**), they can strike another user, NPC, or thing with a melee weapon. Striking is a basic hit and a die roll is performed to determine whether or not the hit was successful. If successful, damage will be applied to the object that was struck.
   * Aliases: **hit**, **slash**, **bash**, **punch**
