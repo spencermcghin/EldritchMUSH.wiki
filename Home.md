@@ -16,8 +16,8 @@ Here you will find everything you need to get started on your online Eldritch ad
 ***
 
 ### In this section you will find:
-* What is Eldritch?
-* What is a MUSH (or MUD)?
+* [What is Eldritch?](https://github.com/spencermcghin/mush_test/wiki/Home#what-is-eldritch)
+* [What is a MUSH (or MUD)?](https://github.com/spencermcghin/mush_test/wiki/Home#what-is-a-mush-or-mud)
 
 ***
 
