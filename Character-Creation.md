@@ -141,7 +141,7 @@ You can see your character sheet by typing the following command.
 > ![Mudlet Character Sheet](images/MudletCharacterSheet.png)
 
 ## Character Status
-You can see your character status by typing the following command. This essentially a brief version of the character sheet, but it simplifies it to view useful, changeable stats. It will be most useful during combat.
+You can see your character status by typing the following command. This is essentially a brief version of the character sheet, but it simplifies it to view useful, changeable stats. It will be most useful during combat.
 
 **_charstatus_**
 
