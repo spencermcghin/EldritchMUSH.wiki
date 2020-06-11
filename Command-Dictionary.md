@@ -20,6 +20,12 @@ Sometimes, a command has aliases. This means you can use any of the aliases to p
 
 For example, a user can type "hit \<target\>", "punch \<target\>", "bash \<target\>", "strike \<target\>", or "slash \<target\>", and these will all perform the same exact action.
 
+***
+
+
+
+***
+
 ## General Character Commands
 The following commands can be used by characters at any time, in any location.
 
@@ -29,36 +35,40 @@ The following commands can be used by characters at any time, in any location.
 * **charstatus** - View a brief summary of your character's combat status.
   * Aliases: **status**, **char status**, **character status**, **view status**
 
-* **setbody <#>** - Sets the body value of your character. All characters start with body 3 by default.
+* **setarmorvalue \<value\>** - Sets level of the armor your character wears. This is used to determine how many points it adds to your total Armor Value.
+  * Possible Values: 0 - 8, dependent on the type of armor your character wears.
+  * If damaged, your armor can be taken to a blacksmith. Blacksmith repair is purely roleplay, but once complete, you may use this command to restore your armor value.
+
+* **setbody \<value\>** - Sets the body value of your character. All characters start with body 3 by default.
   * Possible Values: Between -6 and 3
   * Note that bow and cleave attacks will be applied directly to your character's body.
   * Body value can be recovered by being healed.
   * In our round based combat, you may be asked by the DM to set your body value manually using this command. In other cases, such as being subject to a "strike", your body value will be automatically re-calculated.
 
-* **setbow <#>** - You must equip a bow before you are able to use the shoot command. This command allows you to equip or unequip a bow. You will not be able to equip a melee weapon if this is set to 1.
+* **setbow \<value\>** - You must equip a bow before you are able to use the shoot command. This command allows you to equip or unequip a bow. You will not be able to equip a melee weapon if this is set to 1.
   * Possible Values:  
     * 0 - Unequips your bow.
     * 1 - Equips your bow.
 
-* **setmelee <#>** - You must equip a weapon/fists before you are able to attack. This command allows you to equip or unequip a melee weapon. You will not be able to equip a bow if this is set to 1.
+* **setmelee \<value\>** - You must equip a weapon/fists before you are able to attack. This command allows you to equip or unequip a melee weapon. You will not be able to equip a bow if this is set to 1.
   * Possible Values:
     * 0 - Unequips your character's weapon or lowers their fists.
     * 1 - Equips your character's weapon or raises their fists.
 
-* **setshieldvalue <#>** - Sets the shield value of your shield. This is used to determine how many points it adds to your total Armor Value.
+* **setshieldvalue \<value\>** - Sets the shield value of your shield. This is used to determine how many points it adds to your total Armor Value.
   * Possible Values:
     * 0 - Sets a shield value of 0 to your character. This equates to your character not having a shield to use.
     * 1 - Sets a shield value of 1 to your character. This equates to a level 0 (Iron) shield.
     * 2 - Sets a shield value of 2 to your character. This equates to a level 1 (Hardened Iron) shield.
     * 3 - Sets a shield value of 3 to your character. This equates to a level 2 (Steel) shield.
     * 4 - Sets a shield value of 4 to your character. This equates to a level 3 (Masterwork) shield.
+  * If damaged, your shield can be taken to a blacksmith. Blacksmith repair is purely roleplay, but once complete, you may use this command to restore your shield value.
 
-* **settough <#>** - Sets the tough level of your character. Used as a variable in determining total Armor Value.
+* **settough \<value\>** - Sets the tough level of your character. Used as a variable in determining total Armor Value.
   * Possible Values: 0, 1, 2, 3, 4, 5
-  * Once lost, Tough cannot be regained via Skill Refresh.
-  * Tough can only be recovered by use of the Rally or Battlefield Commander skills. If you are in a room in which another character uses one of these two skills, you will be prompted to manually update your tough value using this command.
+  * Once lost, Tough can only be recovered by use of the Rally or Battlefield Commander skills. If you are in a room in which another character uses one of these two skills, you will be prompted to manually update your tough value using this command.
 
-* **setweaponvalue <#>** - 
+* **setweaponvalue \<value\>** - 
   * Possible Values:  
     * 0 - Sets a weapon value of 0 to your character. This equates to your character using their fists.
     * 1 - Sets a weapon value of 1 to your character. This equates to a level 0 (Iron) melee weapon (one-handed or two-handed) or a level 0 bow.
@@ -79,49 +89,56 @@ The following commands can be used by characters at any time, in any location.
   * Damage is applied to the target first to their shield (if they have one equipped), then armor, then tough, then body.
 
 ## Character Generation Commands
-The following commands can only be used in the character generation room, **Chargen**. Once the character has entered the game from this room, they can no longer use these commands.
+In addition to the general character commands seen above, the following commands can only be used in the character generation room, **Chargen**. Once the character has entered the game from this room, they can no longer use these commands.
 
-#### General Skills
-* **setmasterofarms \<level\>** - Sets your level of Master of Arms. This score is used in determining your attack roll in combat.
+### Generalist Skills
+* **setarmorspecialist \<value\>** - Sets your Armor Specialist value.
+  * Possible Values:
+    * 0 - No additional point added to your AV total.
+    * 1 - An additional point is added when calculating your AV total.
+
+* **setmasterofarms \<value\>** - Sets your level of Master of Arms. This score is used in determining your attack roll in combat.
   * Possible Values:
     * 0 - A 1d6 is used for your attack roll
     * 1 - A 1d10 is used for your attack roll
     * 2 - 2d6 is used for your attack roll
     * 3 - 2d8 is used for your attack roll
 
-* **setmedicine \<level\>** - Sets your level of Medicine.
+* **setmedicine \<value\>** - Sets your level of Medicine.
   * Possible Values: 0, 1, 2, 3
   * Your level of medicine is equivalent to how many points of body you can restore during one round of combat.
   * Medicine can only be applied to characters who are in the Bleeding state (their body value is between 0 and -2).
   * Medicine can only heal a character up to body value 1.
   * Medicine does not heal the wounded state.
 
-* **setperception \<level\>** - Sets your level of perception. This will reveal secret information in rooms and on objects.
+* **setperception \<value\>** - Sets your level of perception. This will automatically reveal secret information to you in rooms and on objects.
   * Possible Values: 0, 1, 2, 3
 
-* **setstabilize \<level\>** - Sets your level of stabilize.
+* **settracking \<value\>** - Sets your level of Tracking. This will automatically reveal secret information to you in rooms and on objects.
+  * Possible Values: 0, 1, 2, 3
+
+* **setresist \<value\>** - Sets level of the Resist skill. You will be limited to this number during the course of play, or for the day. Resist adds one point to your total body value and negates the effects of an active martial skill. Do not need to roll for hit success using this attack.
+  * Possible Values: 0, 1, 2, 3, 4, 5
+  * 
+
+* **setdisarm \<level\>** - Sets level of the disarm skill. You will be limited to this number during the course of play, or for the day. Resist adds one point to your total body value and may make your opponent lose their turn next round.
+
+### Professions Skills
+
+* **setstabilize \<value\>** - Sets your level of stabilize.
   * Possible Values: 0, 1, 2, 3
   * Your level of stabilize is equivalent to how many points of body you can restore during one round of combat.
   * Stabilize can be applied to characters who are in the Bleeding **OR** Dying state (their body value is between 0 and -6).
   * Stabilize can only heal a character up to body value 1.
   * Stabilize does not heal the wounded state.
 
-* **settracking \<level\>** - Sets your level of tracking. This will reveal secret information in rooms and on objects.
-  * Possible Values: 0, 1, 2, 3
-
 * **setwyldinghand \<level\>** - Sets level of the wylding hand skill. This score is used to determine your attack score in game when in combat.
+
+### Active Martial Skills
+Unless otherwise noted, you will need to roll an attack roll to determine success of the attack. This is done by using the corresponding command.
 
 * **medicine <target>** - Target of the skill gains one body point per use until they are at 1 body. This ability will not allow the target to go over 1 body point. Note that using this effect will set the weakness condition on the target. Only works while target's body between -3 and 0.
 
 * **stabilize <target>** - Target of the skill gains one body point per use until they are at 1 body. This ability will not allow the target to go over 1 body point. Note that using this effect will set the weakness condition on the target. Only works while target's body between -6 and 0. A character is considered dead after dropping below -6 body.
-
-#### Active Martial Skills
-Unless otherwise noted, you will need to roll an attack roll to determine success of the attack. This is done by using the corresponding command.
-
-* **setresist \<level\>** - Sets level of the resist skill. You will be limited to this number during the course of play, or for the day. Resist adds one point to your total body value and negates the effects of an active martial skill. Do not need to roll for hit success using this attack.
-
-* **setdisarm \<level\>** - Sets level of the disarm skill. You will be limited to this number during the course of play, or for the day. Resist adds one point to your total body value and may make your opponent lose their turn next round.
-
-
 
 ### 
