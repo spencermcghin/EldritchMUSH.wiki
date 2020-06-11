@@ -78,6 +78,7 @@ The following commands can be used by characters at any time, in any location.
   * To send the same message to multiple characters: **whisper \<target 1\>, \<target 2\>, ... = \<Message\>**
 
 ### Skill or Value Setters
+These commands are available both in and out of Chargen. You may need to manually set these values during roleplay or combat. Each command details when you might need to use them.
 
 * **setarmorvalue \<value\>** - Sets level of the armor your character wears. This is used to determine how many points it adds to your total Armor Value.
   * Possible Values: 0 - 8, dependent on the type of armor your character wears.
@@ -129,6 +130,16 @@ In addition to the general character commands seen above, the following commands
     * 0 - No additional point added to your AV total.
     * 1 - An additional point is added when calculating your AV total.
 
+* **setcleave \<target\>** - Sets level of the Cleave skill. You will be limited to this number during the course of play, or for the day.
+  * Possible Values: 0, 1, 2, 3, 4, 5
+  * When used, cleave deals 2 damage directly to the target's body, bypassing all of their AV score.
+  * Can only be used with a two-handed weapon.
+
+* **setdisarm \<level\>** - Sets level of the Disarm skill. You will be limited to this number during the course of play, or for the day.
+  * Possible Values: 0, 1, 2, 3, 4, 5
+  * When used, disarm sets your target's melee to 0, which means they will have to spend an action re-equipping their weapon.
+  * Fails on targets with no weapon and on targets wielding bows or shields.
+
 * **setmasterofarms \<value\>** - Sets your level of Master of Arms. This score is used in determining your attack roll in combat.
   * Possible Values:
     * 0 - A 1d6 is used for your attack roll
@@ -139,22 +150,54 @@ In addition to the general character commands seen above, the following commands
 * **setmedicine \<value\>** - Sets your level of Medicine.
   * Possible Values: 0, 1, 2, 3
   * Your level of medicine is equivalent to how many points of body you can restore during one round of combat.
-  * Medicine can only be applied to characters who are in the Bleeding state (their body value is between 0 and -2).
+  * Medicine can only be applied to characters who are in the Bleeding state (their body value is between 0 and -3).
   * Medicine can only heal a character up to body value 1.
   * Medicine does not heal the wounded state.
 
 * **setperception \<value\>** - Sets your level of perception. This will automatically reveal secret information to you in rooms and on objects.
   * Possible Values: 0, 1, 2, 3
 
+* **setresist \<value\>** - Sets level of the Resist skill. You will be limited to this number during the course of play, or for the day.
+  * Possible Values: 0, 1, 2, 3, 4, 5
+  * When used, resist adds one point to your total body value if you recently took damage to your body, or adds one point to your tough if you did not recently take damage to your body.
+
+* **setstagger \<value\>** - Sets level of the Stagger skill. You will be limited to this number during the course of play, or for the day.
+  * Possible Values: 0, 1, 2, 3, 4, 5
+  * When used, stagger applies a -2 penalty to your attack, but if the attack is successful, it deals 2 damage.
+
+* **setstun \<value\>** - Sets level of the Stun skill. You will be limited to this number during the course of play, or for the day.
+  * Possible Values: 0, 1, 2, 3, 4, 5
+  * When used, stun makes the target unable to take any actions during the next round.
+  * Stun must be performed from a rear position or when coming out of stealth. This is purely roleplay, as there is no command to indicate attacking from the rear or stealthing.
+
+* **setsunder \<value\>** - Sets level of the Sunder skill. You will be limited to this number during the course of play, or for the day.
+  * Possible Values: 0, 1, 2, 3, 4, 5
+  * When used, sunder subtracts your master of arms skill from the target's current AV, and deals 2 damage to them.
+  * Can only be used with a two-handed weapon.
+
 * **settracking \<value\>** - Sets your level of Tracking. This will automatically reveal secret information to you in rooms and on objects.
   * Possible Values: 0, 1, 2, 3
 
-* **setresist \<value\>** - Sets level of the Resist skill. You will be limited to this number during the course of play, or for the day. Resist adds one point to your total body value and negates the effects of an active martial skill. Do not need to roll for hit success using this attack.
-  * Possible Values: 0, 1, 2, 3, 4, 5
-
-* **setdisarm \<level\>** - Sets level of the disarm skill. You will be limited to this number during the course of play, or for the day. Resist adds one point to your total body value and may make your opponent lose their turn next round.
-
 ### Professions Skills
+* **setbattlefieldcommander \<value\>** - Sets your level of Battlefield Commander.
+  * Possible Values: 0, 1, 2, 3
+  * Battlefield Commander emotes that the power has been used and allows all characters in the room to add 1 tough to their current tough value.
+
+* **setbattlefieldmedicine \<value\>** - Sets your level of Battlefield Medicine.
+  * Possible Values: 0, 1
+  * Battlefield Medicine can be used to heal a character 1 point of body per round of combat.
+  * Can only be used on characters whose body level is between 0 and 2.
+  * Battlefield Medicine does not heal the wounded state.
+
+* **setchirurgeon \<value\>** - Sets your level of Chirurgeon.
+  * Possible Values: 0, 1
+  * Chirurgeon can be used to heal all of a character's body damage and remove the wounded state.
+  * Cannot be used in combat and requires roleplay.
+
+* **setrally \<value\>** - Sets your level of Rally.
+  * Possible Values: 0, 1, 2, 3
+  * Rally emotes that the power has been used and allows all characters in the room that they may ignore the fear effect.
+  * Characters still cannot act during that round, but they may stop the process of fleeing from combat.
 
 * **setstabilize \<value\>** - Sets your level of stabilize.
   * Possible Values: 0, 1, 2, 3
@@ -168,24 +211,61 @@ In addition to the general character commands seen above, the following commands
 ## Combat Commands
 
 ### Offensive Commands
-* **shoot \<target\>** - If your character is equipped with a bow (see **setbow**), they can shoot another characer or NPC. A die roll is performed to determine whether or not the shot was successful. If successful, damage will be applied to the object that was struck.
+* **cleave \<target\>** - If successful, deal 2 damage directly to the target's body, bypassing all of their AV score.
+  * Can only be used when equipped with a two-handed weapon.
+
+* **disarm \<target\>** - Set's your target's melee to 0. This means that they will need to spend one round re-equipping their weapon.
+  * Fails on targets with no weapon.
+  * Fails on targets with a bow or shield equipped.
+
+* **shoot \<target\>** - If your character is equipped with a bow (see **setbow**), they can shoot another character or NPC. If successful, damage will be applied to the object that was struck.
   * Penalty to attack roll: -2
   * Damage: 1
   * Damage is applied directly to the body of the target, if the attack was successful.
 
-* **strike \<target\>** - When your character is ready for combat (see **setmelee**), they can strike another character or NPC with a melee weapon or fists. Striking is a basic hit and a die roll is performed to determine whether or not the hit was successful. If successful, damage will be applied to the target that was struck.
+* **stun \<target\>** - Prevents the target from taking any action during the next round.
+  * Must be performed from the rear position of the target or coming out of stealth.
+  * Attacking from the rear or stealthing are purely roleplay; there is no command to indicate you are doing one of these two things.
+
+* **stagger \<target\>** - Applies a penalty of -2 to your attack, but if successful, deals 2 damage instead of 1.
+
+* **strike \<target\>** - When your character is ready for combat (see **setmelee**), they can strike another character or NPC with a melee weapon or fists. If successful, damage will be applied to the target that was struck.
   * Aliases: **hit**, **slash**, **bash**, **punch**
   * Damage:
     * 1 if one-handed or using fists
     * 2 if two-handed
   * Damage is applied to the target first to their shield (if they have one equipped), then armor, then tough, then body.
 
+* **sunder \<target\>** - Substracts your Master of Arms skill from the target's current AV score, and deals 2 damage to them.
+  * Can only be used with a two-handed weapon.
+
 ### Defensive Commands
+* **battlefieldcommander** - Emotes to the room that every character in the room can add 1 tough to their tough value.
+
+* **disengage** - Emotes that your character is stepping away from combat and attempting to flee. A player can disengage as their action in combat, and then take no action on the next round.
+  * They can still be attacked in both rounds, but if the character does not attack again, they can then flee the combat.
+
+* **rally** - Emotes to the room that the characters in the room can ignore the fear effect.
+  * Players that were affected by the fear can not take an action that round, but they can stop actively attempting to flee combat.
+
+* **resist** - Resist either restores 1 point of body if you have recently taken body damage, or it adds 1 to your tough score if you have not recently taken body damage.
 
 ## Healing Commands
+* **medic \<target\>** - This is the Battlefield Medicine ability. Target of the skill gains one body point per use (or round) until they are at 3 body.
+  * Can be applied to any character with a body value between 0 and 2.
+  * Does not heal the wounded state.
 
-* **medicine <target>** - Target of the skill gains one body point per use until they are at 1 body. This ability will not allow the target to go over 1 body point. Note that using this effect will set the weakness condition on the target. Only works while target's body between -3 and 0.
+* **heal \<target\>** - This is the Chirurgeon ability. Target of the skill will have all of their body restored back to 3 and removes the wounded state.
+  * Cannot be used during combat and requires roleplay.
 
-* **stabilize <target>** - Target of the skill gains one body point per use until they are at 1 body. This ability will not allow the target to go over 1 body point. Note that using this effect will set the weakness condition on the target. Only works while target's body between -6 and 0. A character is considered dead after dropping below -6 body.
+* **medicine \<target\>** - Target of the skill gains one body point per use (or round) until they are at 1 body. 
+  * Can be applied to any character in the Bleeding state (body value between -3 and 0), but not the dying state (body value between -6 and -4).
+  * This ability will not allow the target to go over 1 body point. 
+  * Does not heal the wounded state.
+
+* **stabilize \<target\>** - Target of the skill gains one body point per use (or round) until they are at 1 body. 
+  * Can be applied to any character in the Bleeding or Dying state (body value between -6 and 0).
+  * This ability will not allow the target to go over 1 body point. 
+  * Does not heal the wounded state.
 
 ### 
