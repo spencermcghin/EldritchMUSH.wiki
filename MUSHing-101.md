@@ -12,11 +12,11 @@
 ***
 
 ### In this section you will find:
-* Speaking
-* Posing
-* WHO
-* Paging
-* Looking
+* [Speaking](https://github.com/spencermcghin/mush_test/wiki/MUSHing-101#speaking)
+* [Posing](https://github.com/spencermcghin/mush_test/wiki/MUSHing-101#posing)
+* [WHO](https://github.com/spencermcghin/mush_test/wiki/MUSHing-101#who)
+* [Paging](https://github.com/spencermcghin/mush_test/wiki/MUSHing-101#paging)
+* [Looking](https://github.com/spencermcghin/mush_test/wiki/MUSHing-101#looking)
 
 ***
 
