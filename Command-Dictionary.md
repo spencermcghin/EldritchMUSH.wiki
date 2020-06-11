@@ -20,7 +20,7 @@ Sometimes, a command has aliases. This means you can use any of the aliases to p
 
 For example, a user can type "hit \<target\>", "punch \<target\>", "bash \<target\>", "strike \<target\>", or "slash \<target\>", and these will all perform the same exact action.
 
-### Character Commands
+## General Character Commands
 The following commands can be used by characters at any time, in any location.
 
 * **charsheet** - View your character's full skill and status list.
@@ -29,20 +29,44 @@ The following commands can be used by characters at any time, in any location.
 * **charstatus** - View a brief summary of your character's combat status.
   * Aliases: **status**, **char status**, **character status**, **view status**
 
-* **setmelee <#>** - You must equip a weapon/fists before you are able to attack. This command allows you to equip or unequip a melee weapon. You will not be able to equip a bow if this is set to 1.
-  * 0 - Unequips your character's weapon or lowers their fists.
-  * 1 - Equips your character's weapon or raises their fists.
+* **setbody <#>** - Sets the body value of your character. All characters start with body 3 by default. Note that bow and cleave attacks will be applied directly to your character's body. Body value can be recovered by being healed. In our round based combat, you may be asked by the DM to set your body value manually using this command. In other cases, such as being subject to a "strike", your body value will be automatically re-calculated.
+  * Possible Values: Between -6 and 3
 
 * **setbow <#>** - You must equip a bow before you are able to use the shoot command. This command allows you to equip or unequip a bow. You will not be able to equip a melee weapon if this is set to 1.
-  * 0 - Unequips your bow.
-  * 1 - Equips your bow.
+  * Possible Values:  
+    * 0 - Unequips your bow.
+    * 1 - Equips your bow.
+
+* **setmelee <#>** - You must equip a weapon/fists before you are able to attack. This command allows you to equip or unequip a melee weapon. You will not be able to equip a bow if this is set to 1.
+  * Possible Values:
+    * 0 - Unequips your character's weapon or lowers their fists.
+    * 1 - Equips your character's weapon or raises their fists.
+
+* **setshieldvalue <#>** - Sets the shield value of your shield. This is used to determine how many points it adds to your total Armor Value.
+  * Possible Values:
+    * 0 - Sets a shield value of 0 to your character. This equates to your character not having a shield to use.
+    * 1 - Sets a shield value of 1 to your character. This equates to a level 0 (Iron) shield.
+    * 2 - Sets a shield value of 2 to your character. This equates to a level 1 (Hardened Iron) shield.
+    * 3 - Sets a shield value of 3 to your character. This equates to a level 2 (Steel) shield.
+    * 4 - Sets a shield value of 4 to your character. This equates to a level 3 (Masterwork) shield.
+
+* **settough <#>** - Sets the tough level of your character. Used as a variable in determining total Armor Value.
+  * Possible Values: 0, 1, 2, 3, 4, 5
+  * Once lost, Tough cannot be regained via Skill Refresh.
+  * Tough can only be recovered by use of the Rally or Battlefield Commander skills.
 
 * **setweaponvalue <#>** - 
-  * 0 - Sets a weapon value of 0 to your character. This equates to your character using their fists.
-  * 1 - Sets a weapon value of 1 to your character. This equates to a level 0 (Iron) melee weapon (one-handed or two-handed) or a level 0 bow.
-  * 2 - Sets a weapon value of 2 to your character. This equates to a level 1 (Hardened Iron) melee weapon (one-handed or two-handed) or a level 1 bow.
-  * 3 - Sets a weapon value of 3 to your character. This equates to a level 2 (Steel) melee weapon (one-handed or two-handed) or a level 2 bow.
-  * 4 - Sets a weapon value of 4 to your character. This equates to a level 3 (Masterwork) melee weapon (one-handed or two-handed) or a level 3 bow.
+  * Possible Values:  
+    * 0 - Sets a weapon value of 0 to your character. This equates to your character using their fists.
+    * 1 - Sets a weapon value of 1 to your character. This equates to a level 0 (Iron) melee weapon (one-handed or two-handed) or a level 0 bow.
+    * 2 - Sets a weapon value of 2 to your character. This equates to a level 1 (Hardened Iron) melee weapon (one-handed or two-handed) or a level 1 bow.
+    * 3 - Sets a weapon value of 3 to your character. This equates to a level 2 (Steel) melee weapon (one-handed or two-handed) or a level 2 bow.
+    * 4 - Sets a weapon value of 4 to your character. This equates to a level 3 (Masterwork) melee weapon (one-handed or two-handed) or a level 3 bow.
+
+* **shoot \<target\>** - If your character is equipped with a bow (see **setbow**), they can shoot another user, NPC, or thing with a bow. A die roll is performed to determine whether or not the shot was successful. If successful, damage will be applied to the object that was struck.
+  * Penalty to attack roll: -2
+  * Damage: 1
+  * Damage is applied directly to the body of the target, if the attack was successful.
 
 * **strike \<target\>** - When your character is ready for combat (see **setmelee**), they can strike another character or NPC with a melee weapon or fists. Striking is a basic hit and a die roll is performed to determine whether or not the hit was successful. If successful, damage will be applied to the target that was struck.
   * Aliases: **hit**, **slash**, **bash**, **punch**
@@ -51,25 +75,15 @@ The following commands can be used by characters at any time, in any location.
     * 2 if two-handed
   * Damage is applied to the target first to their shield (if they have one equipped), then armor, then tough, then body.
 
-* **shoot \<target\>** - If your character is equipped with a bow (see **setbow**), they can shoot another user, NPC, or thing with a bow. A die roll is performed to determine whether or not the shot was successful. If successful, damage will be applied to the object that was struck.
-  * Penalty to attack roll: -2
-  * Damage: 1
-  * Damage is applied directly to the body of the target, if the attack was successful.
-
-* **settough <#>** - Sets the tough level of your character. Used as a variable in determining total Armor Value.
-
-* **setshieldvalue <#>** - Sets the shield value of your shield. This is used to determine how many points it adds to your total Armor Value.
-
-* **setbody <#>** - Sets the body value of your character. All characters start with three body. Note that bow and Cleave attacks will subtract from your body.
-
-
-### Character Generation Commands
-The following commands can only be used in the character generation room, **chargen**. Once the character has entered the game from this room, they cannot use these commands.
+## Character Generation Commands
+The following commands can only be used in the character generation room, **Chargen**. Once the character has entered the game from this room, they cannot use these commands.
 
 #### General Skills
 * **setperception \<level\>** - Sets your level of perception. This will reveal secret information in rooms and on objects.
+  * Possible Values: 0, 1, 2, 3
 
 * **settracking \<level\>** - Sets your level of tracking. This will reveal secret information in rooms and on objects.
+  * Possible Values: 0, 1, 2, 3
 
 * **setmasterofarms \<level\>** - Sets your level of master of arms. This score is used to determine your attack score in game when in combat.
 
