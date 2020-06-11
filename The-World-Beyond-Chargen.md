@@ -12,7 +12,7 @@
 ***
 
 ### In this section you will find:
-* Description and Location
+* [Description and Location](#description-and-location)
 * Exits
 * Objects and Players
 * Interacting with Players
