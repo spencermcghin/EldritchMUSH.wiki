@@ -13,12 +13,12 @@
 
 ### In this section you will find:
 * [Description and Location](#description-and-location)
-* Exits
-* Objects and Players
-* Interacting with Players
-* Interacting with Objects
-* NPCs
-* MUSHing Etiquette
+* [Exits](#exits)
+* [Objects and Players](#objects-and-players)
+* [Interacting with Players](#interacting-with-players)
+* [Interacting with Objects](#interacting-with-objects)
+* [NPCs](#npcs)
+* [MUSHing Etiquette](#mushing-etiquette)
 
 ***
 
