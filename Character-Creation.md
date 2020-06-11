@@ -12,13 +12,13 @@
 ***
 
 ### In this section you will find:
-* Setting Your Stats
-  * General Stats
-  * Profession Stats
-  * Combat Stats
-* Character Sheet
-* Character Status
-* Character Description
+* [Setting Your Character's Stats](https://github.com/spencermcghin/mush_test/wiki/Character-Creation#setting-your-characters-stats)
+  * [General Stats](https://github.com/spencermcghin/mush_test/wiki/Character-Creation#general-stats)
+  * [Profession Stats](https://github.com/spencermcghin/mush_test/wiki/Character-Creation#profession-stats)
+  * [Combat Stats](https://github.com/spencermcghin/mush_test/wiki/Character-Creation#combat-stats)
+* [Character Sheet](https://github.com/spencermcghin/mush_test/wiki/Character-Creation#character-sheet)
+* [Character Status](https://github.com/spencermcghin/mush_test/wiki/Character-Creation#character-status)
+* [Character Description](https://github.com/spencermcghin/mush_test/wiki/Character-Creation#character-description)
 
 ***
 
