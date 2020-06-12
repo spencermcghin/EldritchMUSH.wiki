@@ -162,11 +162,11 @@ This returns the object’s description. The object’s description is text that
 
 To set a description for your character, type the following command.
 
-**_desc me = \<Text of your description\>_**
+**_setdesc = \<Text of your description\>_**
 
 Here is a sample description for a character from House Corveaux.
 
-_desc me = Before you is a young man in his early twenties with a strong jawline and handsome features. Fine locks of blond hair cascade down over his shoulders and are a sharp contrast to his deep green eyes. He wears a tunic that is the color of blue and gold, the heraldry of House Corveaux._
+_setdesc = Before you is a young man in his early twenties with a strong jawline and handsome features. Fine locks of blond hair cascade down over his shoulders and are a sharp contrast to his deep green eyes. He wears a tunic that is the color of blue and gold, the heraldry of House Corveaux._
 
 ***
 
