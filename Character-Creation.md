@@ -95,7 +95,7 @@ For example, **_settracking 3_** will set your tracking to level 3. If you made 
 * Possible values: 0, 1: 
 * Sets your Stabilize score between 0 and 1.
 
-**setbattlefieldmedicine**
+**setmedic**
 * Possible values: 0, 1: 
 * Sets your Battlefield Medicine score between 0 and 1.
 
