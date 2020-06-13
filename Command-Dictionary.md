@@ -46,6 +46,15 @@ The following commands can be used by characters at any time, in any location.
 * **charstatus** - View a brief summary of your character's combat status.
   * Aliases: **status**, **char status**, **character status**, **view status**
 
+* **diagnose \<target\>** - This allows the character the diagnose the current state of their body or another character's body. The Medicine skill is not a prerequisite to diagnose themselves, but it is a prerequisite to diagnose another character.
+  * Aliases: **dia**, **check**, **diagnose me**, **diagnose self**, **diagnose**
+  * The logic of the response is as follows:
+    * Body Value = 3 - Character requires no healing and is just fine.
+    * 1 <= Body Value <= 2 - Character is a bit bruised and could use some tending.
+    * -3 <= Body Value <= 0 - Character is bleeding and needs medicine immediately.
+    * -6 <= Body Value <= -4 - Character is dying and needs to be stabilized immediately.
+    * Body Value < -6 - Character is dead.
+
 * **dice \<dice to roll\>** - Roll a dice of your choosing. 
   * Examples:
     * _dice 1d6_
@@ -102,6 +111,11 @@ These commands are available both in and out of Chargen. You may need to manuall
     * 0 - Unequips your character's weapon or lowers their fists.
     * 1 - Equips your character's weapon or raises their fists.
 
+* **setshield \<value\>** - You must equip a shield before you are able to defend with one. This command allows you to equip or unequip a shield.
+  * Possible Values:
+    * 0 - Unequips your character's shield.
+    * 1 - Equips your character's shield.
+
 * **setshieldvalue \<value\>** - Sets the shield value of your shield. This is used to determine how many points it adds to your total Armor Value.
   * Possible Values:
     * 0 - Sets a shield value of 0 to your character. This equates to your character not having a shield to use.
@@ -114,6 +128,11 @@ These commands are available both in and out of Chargen. You may need to manuall
 * **settough \<value\>** - Sets the tough level of your character. Used as a variable in determining total Armor Value.
   * Possible Values: 0, 1, 2, 3, 4, 5
   * Once lost, Tough can only be recovered by use of the Rally or Battlefield Commander skills. If you are in a room in which another character uses one of these two skills, you will be prompted to manually update your tough value using this command.
+
+* **settwohanded \<value\>** - You must equip a two-handed weapon before you are able to attack with one. This command allows you to equip or unequip a two-handed weapon. You will not be able to equip a bow if this is set to 1. **setmelee must also be set to 1 in order to use a two-handed weapon.**
+  * Possible Values:
+    * 0 - Unequips your character's two-handed weapon.
+    * 1 - Equips your character's two-handed weapon.
 
 * **setweaponvalue \<value\>** - 
   * Possible Values:  
@@ -258,12 +277,21 @@ In addition to the general character commands seen above, the following commands
 * **resist** - Resist either restores 1 point of body if you have recently taken body damage, or it adds 1 to your tough score if you have not recently taken body damage.
 
 ## Healing Commands
-* **medic \<target\>** - This is the Battlefield Medicine ability. Target of the skill gains one body point per use (or round) until they are at 3 body.
-  * Can be applied to any character with a body value between 0 and 2.
-  * Does not heal the wounded state.
+* **diagnose \<target\>** - This allows the character the diagnose the current state of their body or another character's body. The Medicine skill is not a prerequisite to diagnose themselves, but it is a prerequisite to diagnose another character.
+  * Aliases: **dia**, **check**, **diagnose me**, **diagnose self**, **diagnose**
+  * The logic of the response is as follows:
+    * Body Value = 3 - Character requires no healing and is just fine.
+    * 1 <= Body Value <= 2 - Character is a bit bruised and could use some tending.
+    * -3 <= Body Value <= 0 - Character is bleeding and needs medicine immediately.
+    * -6 <= Body Value <= -4 - Character is dying and needs to be stabilized immediately.
+    * Body Value < -6 - Character is dead.
 
 * **heal \<target\>** - This is the Chirurgeon ability. Target of the skill will have all of their body restored back to 3 and removes the wounded state.
   * Cannot be used during combat and requires roleplay.
+
+* **medic \<target\>** - This is the Battlefield Medicine ability. Target of the skill gains one body point per use (or round) until they are at 3 body.
+  * Can be applied to any character with a body value between 0 and 2.
+  * Does not heal the wounded state.
 
 * **medicine \<target\>** - Target of the skill gains one body point per use (or round) until they are at 1 body. 
   * Can be applied to any character in the Bleeding state (body value between -3 and 0), but not the dying state (body value between -6 and -4).
