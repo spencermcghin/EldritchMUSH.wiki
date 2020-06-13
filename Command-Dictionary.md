@@ -69,6 +69,8 @@ The following commands can be used by characters at any time, in any location.
 
 * **say \<Text you want to say\>** - Speak to the room you are currently located in; say something that your character would say.
 
+* **setdesc = \<Text you want to describe your character\>** - Describe your character so that whenever another character takes a closer look at yours, they receive the text you set as your description.
+
 * **smile** or **smile \<target\>** - Emote to the room that your character is smiling, or smiling at someone in particular.
   * Aliases: **smile at**, **grin**, **grin at**
 
