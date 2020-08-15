@@ -35,7 +35,7 @@ Mudlet supports almost all operating systems, including Mac, and also supports a
 These are supplied later on this page, along with how exactly to connect using Mudlet. But if you are already familiar with Mudlet, you can find the Eldritch MUSH connection details below.
 
 * Server Address
-  * 52.39.206.232
+  * 34.213.176.14
 * Port
   * 4000
 
