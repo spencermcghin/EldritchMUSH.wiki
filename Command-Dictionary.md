@@ -98,6 +98,9 @@ The following commands can be used by characters at any time, in any location.
 * **unfollow \<target\>** - Unfollows another character or NPC, if you were following them.
   * Aliases: **stop following**, **stopfollowing**, **stop chasing**, **stopchasing**
 
+* **unfollowforce \<target\>** - If you believe there is an error in the follow settings on your character, you can force unfollow another character. This essentially skips all the logic checks of the unfollow command. Please only use it as a last resort as needed.
+  * Aliases: **unfollow force**, **unfollowhard**, **unfollow hard**, **unfollowreset**, **unfollow reset**
+
 * **whisper \<target\> = \<Message you want to say\>** - Whispers a private message to another character or characters in the same location (room) as you.
   * To send the same message to multiple characters: **whisper \<target 1\>, \<target 2\>, ... = \<Message\>**
 
