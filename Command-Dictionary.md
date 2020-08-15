@@ -30,6 +30,7 @@ For example, a user can type "hit \<target\>", "punch \<target\>", "bash \<targe
   * [Generalist Skills](#generalist-skills)
   * [Professions Skills](#professions-skills)
 * [Combat Commands](#combat-commands)
+  * [Equipment](#equipment)
   * [Offensive Commands](#offensive-commands)
   * [Defensive Commands](#defensive-commands)
 * [Healing Commands](#healing-commands)
@@ -62,6 +63,15 @@ The following commands can be used by characters at any time, in any location.
 
 * **drop \<target\>** - Drop an object, if it is in your inventory.
 
+* **follow \<target\>** - Follow another character or NPC. Where this character moves, your character will immediately follow.
+  * Aliases: **chase**
+  * If you are following another character and move to another room away from that character, you will no longer be following them.
+  * If you are in combat, you cannot follow another character.
+  * If your body value is 0 or less, you cannot follow another character.
+
+* **followstatus** - Prints out who you are following and/or who you are leading, if any.
+  * Aliases: **follow status**, **followstat**, **follow stat**, **folstat**, **fol stat**
+
 * **get \<target\>** - Pick up an object, if possible.
 
 * **give \<object\> \<target\>** - Give an object to another character.
@@ -85,15 +95,14 @@ The following commands can be used by characters at any time, in any location.
 
 * **pose \<Action that you want to perform\>** - Pose or "emote" something to the room that your character would do or is doing. Can be combined with saying something by describing an action and using quotes to describe what your character is saying during the action.
 
+* **unfollow \<target\>** - Unfollows another character or NPC, if you were following them.
+  * Aliases: **stop following**, **stopfollowing**, **stop chasing**, **stopchasing**
+
 * **whisper \<target\> = \<Message you want to say\>** - Whispers a private message to another character or characters in the same location (room) as you.
   * To send the same message to multiple characters: **whisper \<target 1\>, \<target 2\>, ... = \<Message\>**
 
 ### Skill or Value Setters
 These commands are available both in and out of Chargen. You may need to manually set these values during roleplay or combat. Each command details when you might need to use them.
-
-* **setarmorvalue \<value\>** - Sets level of the armor your character wears. This is used to determine how many points it adds to your total Armor Value.
-  * Possible Values: 0 - 8, dependent on the type of armor your character wears.
-  * If damaged, your armor can be taken to a blacksmith. Blacksmith repair is purely roleplay, but once complete, you may use this command to restore your armor value.
 
 * **setbody \<value\>** - Sets the body value of your character. All characters start with body 3 by default.
   * Possible Values: Between -6 and 3
@@ -106,41 +115,9 @@ These commands are available both in and out of Chargen. You may need to manuall
     * 0 - Unequips your bow.
     * 1 - Equips your bow.
 
-* **setmelee \<value\>** - You must equip a weapon/fists before you are able to attack. This command allows you to equip or unequip a melee weapon. You will not be able to equip a bow if this is set to 1.
-  * Possible Values:
-    * 0 - Unequips your character's weapon or lowers their fists.
-    * 1 - Equips your character's weapon or raises their fists.
-
-* **setshield \<value\>** - You must equip a shield before you are able to defend with one. This command allows you to equip or unequip a shield.
-  * Possible Values:
-    * 0 - Unequips your character's shield.
-    * 1 - Equips your character's shield.
-
-* **setshieldvalue \<value\>** - Sets the shield value of your shield. This is used to determine how many points it adds to your total Armor Value.
-  * Possible Values:
-    * 0 - Sets a shield value of 0 to your character. This equates to your character not having a shield to use.
-    * 1 - Sets a shield value of 1 to your character. This equates to a level 0 (Iron) shield.
-    * 2 - Sets a shield value of 2 to your character. This equates to a level 1 (Hardened Iron) shield.
-    * 3 - Sets a shield value of 3 to your character. This equates to a level 2 (Steel) shield.
-    * 4 - Sets a shield value of 4 to your character. This equates to a level 3 (Masterwork) shield.
-  * If damaged, your shield can be taken to a blacksmith. Blacksmith repair is purely roleplay, but once complete, you may use this command to restore your shield value.
-
 * **settough \<value\>** - Sets the tough level of your character. Used as a variable in determining total Armor Value.
   * Possible Values: 0, 1, 2, 3, 4, 5
   * Once lost, Tough can only be recovered by use of the Rally or Battlefield Commander skills. If you are in a room in which another character uses one of these two skills, you will be prompted to manually update your tough value using this command.
-
-* **settwohanded \<value\>** - You must equip a two-handed weapon before you are able to attack with one. This command allows you to equip or unequip a two-handed weapon. You will not be able to equip a bow if this is set to 1. **setmelee must also be set to 1 in order to use a two-handed weapon.**
-  * Possible Values:
-    * 0 - Unequips your character's two-handed weapon.
-    * 1 - Equips your character's two-handed weapon.
-
-* **setweaponvalue \<value\>** - 
-  * Possible Values:  
-    * 0 - Sets a weapon value of 0 to your character. This equates to your character using their fists.
-    * 1 - Sets a weapon value of 1 to your character. This equates to a level 0 (Iron) melee weapon (one-handed or two-handed) or a level 0 bow.
-    * 2 - Sets a weapon value of 2 to your character. This equates to a level 1 (Hardened Iron) melee weapon (one-handed or two-handed) or a level 1 bow.
-    * 3 - Sets a weapon value of 3 to your character. This equates to a level 2 (Steel) melee weapon (one-handed or two-handed) or a level 2 bow.
-    * 4 - Sets a weapon value of 4 to your character. This equates to a level 3 (Masterwork) melee weapon (one-handed or two-handed) or a level 3 bow.
 
 ## Character Generation Commands
 In addition to the general character commands seen above, the following commands can only be used in the character generation room, **Chargen**. Once the character has entered the game from this room, they can no longer use these commands.
@@ -235,6 +212,9 @@ In addition to the general character commands seen above, the following commands
     * 3 - 2d8 is used for your attack roll
 
 ## Combat Commands
+
+### Equipment
+* **equip \<item\>** - Equips any number of items to your character. The item must be in the character's inventory in order to equip it. Equipped armor and weapons automatically add value to your Armor Value and Weapon Value, respectively.
 
 ### Offensive Commands
 * **cleave \<target\>** - If successful, deal 2 damage directly to the target's body, bypassing all of their AV score.
