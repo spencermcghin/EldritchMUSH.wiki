@@ -11,6 +11,20 @@
 
 ***
 
+## NOTE: This page is now largely outdated, due to an upgrade we did to the combat system. The system now runs automatically, without the need for the DM to organize rounds. Basically, combat still works the same, but is automated. You should still read this page, but take note of the changes below. We did not have time to update this page before the 8/15/2020 event, so here is the TLDR of what changed.
+
+* The following commands are now obsolete and will no longer be used:
+  * **setmelee**
+  * **setweaponvalue**
+  * **setarmorvalue**
+  * **setshield**
+  * **settwohanded**
+* Note that **setbow** is still valid and should be used if your character uses a bow.
+* Items are now available to be used in game. In order to equip armor or weapons to your character, you use the following command:
+  * **equip \<item\>**
+  * The item must be in your character's inventory.
+  * Your armor and weapon values will be automatically calculated based on what you have equipped.
+
 ### In this section you will find:
 * [Combat Basics](https://github.com/spencermcghin/mush_test/wiki/MUSH-Combat#combat-basics)
   * [Armor Value (AV)](https://github.com/spencermcghin/mush_test/wiki/MUSH-Combat#armor-value-av)
