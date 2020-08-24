@@ -52,10 +52,8 @@ The following commands can be used by characters at any time, in any location.
   * The logic of the response is as follows:
     * Body Value = 3 - Character requires no healing and is just fine.
     * 1 <= Body Value <= 2 - Character is a bit bruised and could use some tending.
-    * -3 <= Body Value <= 0 - Character is bleeding and needs medicine immediately.
-    * -6 <= Body Value <= -4 - Character is dying and needs to be stabilized immediately.
-    * Body Value < -6 - Character is dead.
-
+    * Body Value <= 0 - Character is bleeding and needs medicine immediately. Characters with the Resilience skill will be able to take 1 extra damage per level.
+   
 * **dice \<dice to roll\>** - Roll a dice of your choosing. 
   * Examples:
     * _dice 1d6_
@@ -72,9 +70,9 @@ The following commands can be used by characters at any time, in any location.
 * **followstatus** - Prints out who you are following and/or who you are leading, if any.
   * Aliases: **follow status**, **followstat**, **follow stat**, **folstat**, **fol stat**
 
-* **get \<target\>** - Pick up an object, if possible.
+* **get (optional: \<qty>\) \<object>\ from <target> or get <object>** - Pick up an object, if possible. Qty is used for resources or currency.
 
-* **give \<object\> \<target\>** - Give an object to another character.
+* **give (optional: \<qty>\) \<object>\ to <target>** - Give an object to another character. Qty is used for resources or currency.
 
 * **inv** - View your inventory, if you have picked up objects.
 
@@ -82,9 +80,6 @@ The following commands can be used by characters at any time, in any location.
 
 * **page \<target\> = \<Message you want to say\>** - Sends a private message to another user, even if you are not in the same location as them.
   * Aliases: **tell**
-
-* **push button** - If you are in a room with an ornate wooden box, you can push the button on the box and something will happen.
-  * Aliases: **push**, **button**, **press button**
 
 * **say \<Text you want to say\>** - Speak to the room you are currently located in; say something that your character would say.
 
@@ -108,15 +103,9 @@ The following commands can be used by characters at any time, in any location.
 These commands are available both in and out of Chargen. You may need to manually set these values during roleplay or combat. Each command details when you might need to use them.
 
 * **setbody \<value\>** - Sets the body value of your character. All characters start with body 3 by default.
-  * Possible Values: Between -6 and 3
   * Note that bow and cleave attacks will be applied directly to your character's body.
-  * Body value can be recovered by being healed.
-  * In our round based combat, you may be asked by the DM to set your body value manually using this command. In other cases, such as being subject to a "strike", your body value will be automatically re-calculated.
-
-* **setbow \<value\>** - You must equip a bow before you are able to use the shoot command. This command allows you to equip or unequip a bow. You will not be able to equip a melee weapon if this is set to 1.
-  * Possible Values:  
-    * 0 - Unequips your bow.
-    * 1 - Equips your bow.
+  * Body value can be recovered by being healed with the medicine or stabilize skills.
+  * Damage is handled automatically in combat. Healing will need to be done per round and is based on the level of the skill.
 
 * **settough \<value\>** - Sets the tough level of your character. Used as a variable in determining total Armor Value.
   * Possible Values: 0, 1, 2, 3, 4, 5
@@ -217,7 +206,7 @@ In addition to the general character commands seen above, the following commands
 ## Combat Commands
 
 ### Equipment
-* **equip \<item\>** - Equips any number of items to your character. The item must be in the character's inventory in order to equip it. Equipped armor and weapons automatically add value to your Armor Value and Weapon Value, respectively.
+* **equip \<item>\ or unequip \<item>\** - Equips or unequips any number of weapon or armor items to your character. The item must be in the character's inventory in order to equip it. Equipped armor and weapons automatically add value to your Armor Value and Weapon Value, respectively.
 
 ### Offensive Commands
 * **cleave \<target\>** - If successful, deal 2 damage directly to the target's body, bypassing all of their AV score.
@@ -233,8 +222,6 @@ In addition to the general character commands seen above, the following commands
   * Damage is applied directly to the body of the target, if the attack was successful.
 
 * **stun \<target\>** - Prevents the target from taking any action during the next round.
-  * Must be performed from the rear position of the target or coming out of stealth.
-  * Attacking from the rear or stealthing are purely roleplay; there is no command to indicate you are doing one of these two things.
 
 * **stagger \<target\>** - Applies a penalty of -2 to your attack, but if successful, deals 2 damage instead of 1.
 
@@ -245,7 +232,7 @@ In addition to the general character commands seen above, the following commands
     * 2 if two-handed
   * Damage is applied to the target first to their shield (if they have one equipped), then armor, then tough, then body.
 
-* **sunder \<target\>** - Substracts your Master of Arms skill from the target's current AV score, and deals 2 damage to them.
+* **sunder \<target\>** - Decrements one from a character's weapon's material value, as in the live system.
   * Can only be used with a two-handed weapon.
 
 ### Defensive Commands
