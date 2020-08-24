@@ -70,9 +70,9 @@ The following commands can be used by characters at any time, in any location.
 * **followstatus** - Prints out who you are following and/or who you are leading, if any.
   * Aliases: **follow status**, **followstat**, **follow stat**, **folstat**, **fol stat**
 
-* **get (optional: \<qty>\) \<object>\ from <target> or get <object>** - Pick up an object, if possible. Qty is used for resources or currency.
+* **get (optional: \<qty\>) \<object\> from \<target\> or get \<object\>** - Pick up an object, if possible. Qty is used for resources or currency.
 
-* **give (optional: \<qty>\) \<object>\ to <target>** - Give an object to another character. Qty is used for resources or currency.
+* **give (optional: \<qty\>) \<object\> to <target\>** - Give an object to another character. Qty is used for resources or currency.
 
 * **inv** - View your inventory, if you have picked up objects.
 
@@ -206,7 +206,7 @@ In addition to the general character commands seen above, the following commands
 ## Combat Commands
 
 ### Equipment
-* **equip \<item>\ or unequip \<item>\** - Equips or unequips any number of weapon or armor items to your character. The item must be in the character's inventory in order to equip it. Equipped armor and weapons automatically add value to your Armor Value and Weapon Value, respectively.
+* **equip \<item\> or unequip \<item\>** - Equips or unequips any number of weapon or armor items to your character. The item must be in the character's inventory in order to equip it. Equipped armor and weapons automatically add value to your Armor Value and Weapon Value, respectively.
 
 ### Offensive Commands
 * **cleave \<target\>** - If successful, deal 2 damage directly to the target's body, bypassing all of their AV score.
@@ -252,9 +252,6 @@ In addition to the general character commands seen above, the following commands
   * The logic of the response is as follows:
     * Body Value = 3 - Character requires no healing and is just fine.
     * 1 <= Body Value <= 2 - Character is a bit bruised and could use some tending.
-    * -3 <= Body Value <= 0 - Character is bleeding and needs medicine immediately.
-    * -6 <= Body Value <= -4 - Character is dying and needs to be stabilized immediately.
-    * Body Value < -6 - Character is dead.
 
 * **heal \<target\>** - This is the Chirurgeon ability. Target of the skill will have all of their body restored back to 3 and removes the wounded state.
   * Cannot be used during combat and requires roleplay.
