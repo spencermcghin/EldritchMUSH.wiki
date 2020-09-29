@@ -73,6 +73,8 @@ The following commands can be used by characters at any time, in any location.
   * Aliases: **follow status**, **followstat**, **follow stat**, **folstat**, **fol stat**
 
 * **get (optional: \<qty\>) \<object\> from \<target\> or get \<object\>** - Pick up an object, if possible. Qty is used for resources or currency.
+  * Chest and containers - Get items from chests and containers by specifying the container as the target.
+  * Ex: `get 5 gold from chest`
 
 * **give (optional: \<qty\>) \<object\> to <target\>** - Give an object to another character. Qty is used for resources or currency.
 
