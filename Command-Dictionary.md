@@ -77,6 +77,7 @@ The following commands can be used by characters at any time, in any location.
   * Ex: `get 5 gold from chest`
 
 * **give (optional: \<qty\>) \<object\> to <target\>** - Give an object to another character. Qty is used for resources or currency.
+  * Ex: `give 5 gold to chest` `give 20 wood to Wil`
 
 * **inv** - View your inventory, if you have picked up objects. Equipped items will be noted.
 
@@ -104,16 +105,33 @@ The following commands can be used by characters at any time, in any location.
   * To send the same message to multiple characters: **whisper \<target 1\>, \<target 2\>, ... = \<Message\>**
 
 ### Skill or Value Setters
-These commands are available both in and out of Chargen. You may need to manually set these values during roleplay or combat. Each command details when you might need to use them.
+These commands are available both in and out of Chargen. Each command details when you might need to use them.
+
+* **setblacksmith \<value\>** - Sets the blacksmith level of your character. Used as a requirement in crafting blacksmith items. Referenced when using the `forge` command.
+  * Possible Values: 0, 1, 2, 3, 4, 5
+
+* **setartificer \<value\>** - Sets the artificer level of your character. Used as a requirement in crafting artificer items. Referenced when using the `craft` command.
+  * Possible Values: 0, 1, 2, 3, 4, 5
+
+* **setbowyer \<value\>** - Sets the bowyer level of your character. Used as a requirement in crafting bowyer items. Referenced when using the `craft` command.
+  * Possible Values: 0, 1, 2, 3
+
+* **setgunsmith \<value\>** - Sets the gunsmith level of your character. Used as a requirement in crafting gunsmith items. Referenced when using the `craft` command.
+  * Possible Values: 0, 1, 2, 3
 
 * **settough \<value\>** - Sets the tough level of your character. Used as a variable in determining total Armor Value.
   * Possible Values: 0, 1, 2, 3, 4, 5
-  * Once lost, Tough can only be recovered by use of the Rally or Battlefield Commander skills. If you are in a room in which another character uses one of these two skills, you will be prompted to manually update your tough value using this command.
+  * Once lost, Tough can only be recovered by via the appropriate healing mechanism, or on a 12 hour cycle.
 
 ## Character Generation Commands
 In addition to the general character commands seen above, the following commands can only be used in the character generation room, **Chargen**. Once the character has entered the game from this room, they can no longer use these commands.
 
 ### Generalist Skills
+* **setarcher \<value\>** - Sets the archer skill for your character. This is a prerequisite to equipping a bow.
+  * Possible Values: 0, 1
+
+* **setarmorproficiency \<value\>** - Sets the armor proficiency attribute for your character. This is a prerequisite to equipping armor.
+
 * **setarmorspecialist \<value\>** - Sets your Armor Specialist value.
   * Possible Values:
     * 0 - No additional point added to your AV total.
@@ -126,22 +144,29 @@ In addition to the general character commands seen above, the following commands
 
 * **setdisarm \<level\>** - Sets level of the Disarm skill. You will be limited to this number during the course of play, or for the day.
   * Possible Values: 0, 1, 2, 3, 4, 5
-  * When used, disarm sets your target's melee to 0, which means they will have to spend an action re-equipping their weapon.
-  * Fails on targets with no weapon and on targets wielding bows or shields.
+  * When used, disarm deals damage to your opponent based on your equipped weapon and their next turn will be skipped.
+  * Will not succeed on a two-handed weapon, and your turn will be passed, so always be sure to `look` at your opponent before choosing your next attack!
+
+* **setgunner \<level\>** - Sets the gunner attribute of your character. This is a prerequisite to equipping firearms.
+  * Possible Values: 0, 1
+  * Allows the use of firearms.
 
 * **setmasterofarms \<value\>** - Sets your level of Master of Arms. This score is used in determining your attack roll in combat.
   * Possible Values:
-    * 0 - A 1d6 is used for your attack roll
-    * 1 - A 1d10 is used for your attack roll
-    * 2 - 2d6 is used for your attack roll
-    * 3 - 2d8 is used for your attack roll
+    * 0 - 1d6 is used for your attack roll
+    * 1 - 1d10 is used for your attack roll
+    * 2 - 2d6 are used for your attack roll
+    * 3 - 2d8 are used for your attack roll
 
 * **setmedicine \<value\>** - Sets your level of Medicine.
   * Possible Values: 0, 1, 2, 3
   * Your level of medicine is equivalent to how many points of body you can restore during one round of combat.
-  * Medicine can only be applied to characters who are in the Bleeding state (their body value is between 0 and -3).
+  * Medicine can only be applied to characters who are in the Bleeding state (their body value is between 0 and -3 + resilience).
   * Medicine can only heal a character up to body value 1.
-  * Medicine does not heal the wounded state.
+  * Medicine does not heal the Wounded state.
+
+* **setmeleeweapons \value\>** - Sets the Melee Weapons attribute for your character. This is a prerequisite to equipping a melee weapon.
+  * Possible Values: 0, 1
 
 * **setperception \<value\>** - Sets your level of perception. This will automatically reveal secret information to you in rooms and on objects.
   * Possible Values: 0, 1, 2, 3
@@ -149,6 +174,15 @@ In addition to the general character commands seen above, the following commands
 * **setresist \<value\>** - Sets level of the Resist skill. You will be limited to this number during the course of play, or for the day.
   * Possible Values: 0, 1, 2, 3, 4, 5
   * When used, resist adds one point to your total body value if you recently took damage to your body, or adds one point to your tough if you did not recently take damage to your body.
+
+* **setresilience \<value\>** - Sets the level of your Resilience skill. You will be able to receive an extra hit point's worth of damage for every level of this skill, up to a maximum of 3.
+  * Possible Values: 0, 1, 2, 3
+
+* **setshields \value\>** - Sets the Shields attribute for your character.
+  * Possible Values: 0, 1
+
+* **setsniper \value\>** - Sets the Sniper attribute for your character.
+  * Possible Values: 0, 1
 
 * **setstagger \<value\>** - Sets level of the Stagger skill. You will be limited to this number during the course of play, or for the day.
   * Possible Values: 0, 1, 2, 3, 4, 5
@@ -191,7 +225,7 @@ In addition to the general character commands seen above, the following commands
 * **setstabilize \<value\>** - Sets your level of stabilize.
   * Possible Values: 0, 1, 2, 3
   * Your level of stabilize is equivalent to how many points of body you can restore during one round of combat.
-  * Stabilize can be applied to characters who are in the Bleeding **OR** Dying state (their body value is between 0 and -6).
+  * Stabilize can be applied to characters who are in the Bleeding **OR** Dying state.
   * Stabilize can only heal a character up to body value 1.
   * Stabilize does not heal the wounded state.
 
@@ -206,22 +240,22 @@ In addition to the general character commands seen above, the following commands
 
 ### Equipment
 * **equip \<item\> or unequip \<item\>** - Equips or unequips any number of weapon or armor items to your character. The item must be in the character's inventory in order to equip it. 
-
-* Equipped armor and weapons automatically add value to your Armor Value and Weapon Value, respectively. 
-* Shields grant a random chance to block.
-* Equip a quiver with at least one arrow when shooting a bow.
-
+  * Equipped armor and weapons automatically add value to your Armor Value and Weapon Value, respectively. 
+  * Shields - Grant a random chance to block.
+  * Arrows - Equip a quiver with at least one arrow when shooting a bow.
+  * Kits - Equip a kit in order to craft an item of the corresponding type.
+  * Items - Grant their benefit as denoted on its corresponding card. Any item attributes that contribute resists or other daily skills, reset automatically, on a 12 hour cycle.
 
 ### Offensive Commands
 
 * **cleave \<target\>** - If successful, deal 2 damage directly to the target's body, bypassing all of their AV score.
   * Can only be used when equipped with a two-handed weapon.
 
-* **disarm \<target\>** - Set's your target's melee to 0. This means that they will need to spend one round re-equipping their weapon.
+* **disarm \<target\>** - if successful, this attack deals damage according to your weapon type and the target's next turn will be skipped.
   * Fails on targets with no weapon.
-  * Fails on targets with a bow or shield equipped.
-
-* **shoot \<target\>** - If your character is equipped with a bow (see **setbow**), they can shoot another character or NPC. If successful, damage will be applied to the object that was struck.
+  * Fails on targets with a two-handed weapon
+ 
+* **shoot \<target\>** - If your character is equipped with a bow (`equip bow`), they can shoot another character or NPC. If successful, damage will be applied to the object that was struck.
   * Penalty to attack roll: -2
   * Damage: 1
   * Damage is applied directly to the body of the target, if the attack was successful.
@@ -237,11 +271,11 @@ In addition to the general character commands seen above, the following commands
     * 2 if two-handed
   * Damage is applied to the target first to their shield (if they have one equipped), then armor, then tough, then body.
 
-* **sunder \<target\>** - Decrements one from a character's weapon's material value, as in the live system.
+* **sunder \<target\>** - Decrements one from a character's weapon or shield material value, as in the live system.
   * Can only be used with a two-handed weapon.
 
 ### Defensive Commands
-* **battlefieldcommander** - Emotes to the room that every character in the room can add 1 tough to their tough value.
+* **battlefieldcommander** - Emotes to the room and all characters in the room will receive 1 tough.
 
 * **disengage** - Emotes that your character is stepping away from combat and attempting to flee. A player can disengage as their action in combat, and then take no action on the next round.
   * They can still be attacked in both rounds, but if the character does not attack again, they can then flee the combat.
