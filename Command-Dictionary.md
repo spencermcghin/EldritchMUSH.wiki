@@ -44,7 +44,7 @@ The following commands can be used by characters at any time, in any location.
 * **charsheet** - View your character's full skill and status list.
   * Aliases: **sheet**, **char sheet**, **character sheet**, **view sheet**
 
-* **charstatus** - View a brief summary of your character's combat status.
+* **charstatus** - View a brief summary of your character's combat status, including the status of your equipped weapons and armor.
   * Aliases: **status**, **char status**, **character status**, **view status**
 
 * **diagnose \<target\>** - This allows the character the diagnose the current state of their body or another character's body. The Medicine skill is not a prerequisite to diagnose themselves, but it is a prerequisite to diagnose another character.
@@ -61,6 +61,8 @@ The following commands can be used by characters at any time, in any location.
 
 * **drop \<target\>** - Drop an object, if it is in your inventory.
 
+* ** equip\unequip \<item>\** - Equip or unequip an item. Note that many items such as weapons and armor, only give their benefit when equipped.
+
 * **follow \<target\>** - Follow another character or NPC. Where this character moves, your character will immediately follow.
   * Aliases: **chase**
   * If you are following another character and move to another room away from that character, you will no longer be following them.
@@ -74,7 +76,7 @@ The following commands can be used by characters at any time, in any location.
 
 * **give (optional: \<qty\>) \<object\> to <target\>** - Give an object to another character. Qty is used for resources or currency.
 
-* **inv** - View your inventory, if you have picked up objects.
+* **inv** - View your inventory, if you have picked up objects. Equipped items will be noted.
 
 * **look** or **look \<target\>** - Look at a room, object, or character and receive a description about them.
 
@@ -101,11 +103,6 @@ The following commands can be used by characters at any time, in any location.
 
 ### Skill or Value Setters
 These commands are available both in and out of Chargen. You may need to manually set these values during roleplay or combat. Each command details when you might need to use them.
-
-* **setbody \<value\>** - Sets the body value of your character. All characters start with body 3 by default.
-  * Note that bow and cleave attacks will be applied directly to your character's body.
-  * Body value can be recovered by being healed with the medicine or stabilize skills.
-  * Damage is handled automatically in combat. Healing will need to be done per round and is based on the level of the skill.
 
 * **settough \<value\>** - Sets the tough level of your character. Used as a variable in determining total Armor Value.
   * Possible Values: 0, 1, 2, 3, 4, 5
@@ -206,9 +203,15 @@ In addition to the general character commands seen above, the following commands
 ## Combat Commands
 
 ### Equipment
-* **equip \<item\> or unequip \<item\>** - Equips or unequips any number of weapon or armor items to your character. The item must be in the character's inventory in order to equip it. Equipped armor and weapons automatically add value to your Armor Value and Weapon Value, respectively.
+* **equip \<item\> or unequip \<item\>** - Equips or unequips any number of weapon or armor items to your character. The item must be in the character's inventory in order to equip it. 
+
+* Equipped armor and weapons automatically add value to your Armor Value and Weapon Value, respectively. 
+* Shields grant a random chance to block.
+* Equip a quiver with at least one arrow when shooting a bow.
+
 
 ### Offensive Commands
+
 * **cleave \<target\>** - If successful, deal 2 damage directly to the target's body, bypassing all of their AV score.
   * Can only be used when equipped with a two-handed weapon.
 
@@ -225,7 +228,7 @@ In addition to the general character commands seen above, the following commands
 
 * **stagger \<target\>** - Applies a penalty of -2 to your attack, but if successful, deals 2 damage instead of 1.
 
-* **strike \<target\>** - When your character is ready for combat (see **setmelee**), they can strike another character or NPC with a melee weapon or fists. If successful, damage will be applied to the target that was struck.
+* **strike \<target\>** - When your character equips arms and armor, and is ready for combat, they can strike another character or NPC with a melee weapon or fists. If successful, damage will be applied to the target that was struck.
   * Aliases: **hit**, **slash**, **bash**, **punch**
   * Damage:
     * 1 if one-handed or using fists
@@ -246,6 +249,8 @@ In addition to the general character commands seen above, the following commands
 
 * **resist** - Resist either restores 1 point of body if you have recently taken body damage, or it adds 1 to your tough score if you have not recently taken body damage.
 
+* **skip** - Skips your turn when in combat.
+
 ## Healing Commands
 * **diagnose \<target\>** - This allows the character the diagnose the current state of their body or another character's body. The Medicine skill is not a prerequisite to diagnose themselves, but it is a prerequisite to diagnose another character.
   * Aliases: **dia**, **check**, **diagnose me**, **diagnose self**, **diagnose**
@@ -253,21 +258,11 @@ In addition to the general character commands seen above, the following commands
     * Body Value = 3 - Character requires no healing and is just fine.
     * 1 <= Body Value <= 2 - Character is a bit bruised and could use some tending.
 
-* **heal \<target\>** - This is the Chirurgeon ability. Target of the skill will have all of their body restored back to 3 and removes the wounded state.
-  * Cannot be used during combat and requires roleplay.
+* **heal \<target\>** - This functions as both the Medicine and Chirurgeon ability. The higher level of the appropriate skill is applied. Note that this skill requires the equipping and use of a Chirurgeon's kit.
+  * In combat, you will only be able to apply a limited amount of healing per turn.
 
 * **medic \<target\>** - This is the Battlefield Medicine ability. Target of the skill gains one body point per use (or round) until they are at 3 body.
   * Can be applied to any character with a body value between 0 and 2.
-  * Does not heal the wounded state.
-
-* **medicine \<target\>** - Target of the skill gains one body point per use (or round) until they are at 1 body. 
-  * Can be applied to any character in the Bleeding state (body value between -3 and 0), but not the dying state (body value between -6 and -4).
-  * This ability will not allow the target to go over 1 body point. 
-  * Does not heal the wounded state.
-
-* **stabilize \<target\>** - Target of the skill gains one body point per use (or round) until they are at 1 body. 
-  * Can be applied to any character in the Bleeding or Dying state (body value between -6 and 0).
-  * This ability will not allow the target to go over 1 body point. 
   * Does not heal the wounded state.
 
 ***
