@@ -12,9 +12,9 @@
 ## How to use this guide
 Below, you will find a list of commands available to you during your adventures in the Eldritch MUSH.
 
-Commands are denoted by the name of the command followed by the command options inside brackets **<>**. You should not type the brackets in the command line of the MUSH, only type the option you wish to apply to the command. 
+Commands are denoted by the name of the command followed by the command options inside brackets **<>**. You should **not** type the brackets in the command line of the MUSH, only type the option you wish to apply to the command. 
 
-For example, if you wish to equip your melee weapon, you would type "setmelee 1" and hit enter. You would **not** type "setmelee <1>".
+For example, if you wish to equip your melee weapon, you would type `equip iron large weapon`. You would **not** type "equip <iron large weapon>".
 
 Sometimes, a command has aliases. This means you can use any of the aliases to perform the same command. These aliases will be denoted as part of the command definition.
 
@@ -61,7 +61,7 @@ The following commands can be used by characters at any time, in any location.
 
 * **drop \<target\>** - Drop an object, if it is in your inventory.
 
-* ** equip\unequip \<item>\** - Equip or unequip an item. Note that many items such as weapons and armor, only give their benefit when equipped.
+* **equip\unequip \<item>\** - Equip or unequip an item. Note that many items such as weapons and armor, only give their benefit when equipped.
 
 * **follow \<target\>** - Follow another character or NPC. Where this character moves, your character will immediately follow.
   * Aliases: **chase**
