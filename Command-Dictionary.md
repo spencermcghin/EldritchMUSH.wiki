@@ -301,6 +301,8 @@ In addition to the general character commands seen above, the following commands
   * Can be applied to any character with a body value between 0 and 2.
   * Does not heal the wounded state.
 
+* **restore \<target\>** - This is the Chirurgery ability. 
+
 ***
 
 ### Previous Section
